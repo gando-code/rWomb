@@ -1,0 +1,116 @@
+{
+  "generated_utc": "2026-12-17T04:38:57.421633+00:00",
+  "scope": "Toy proxy stress tests; neither clinical nor physical validation.",
+  "results": [
+    {
+      "capability": "A01",
+      "trials": 5000,
+      "seed": 42,
+      "mean_proxy": 0.327059,
+      "naive_accept_count": 5000,
+      "gated_accept_count": 988,
+      "naive_false_clear_count": 379,
+      "gated_false_clear_count": 0,
+      "interpretation": "synthetic review gate only; not biological evidence"
+    },
+    {
+      "capability": "A02",
+      "trials": 5000,
+      "seed": 42,
+      "mean_proxy": 0.445218,
+      "naive_accept_count": 3311,
+      "gated_accept_count": 1354,
+      "naive_false_clear_count": 447,
+      "gated_false_clear_count": 0,
+      "interpretation": "synthetic review gate only; not biological evidence"
+    },
+    {
+      "capability": "A03",
+      "trials": 5000,
+      "seed": 42,
+      "mean_proxy": 0.386658,
+      "naive_accept_count": 3656,
+      "gated_accept_count": 347,
+      "naive_false_clear_count": 390,
+      "gated_false_clear_count": 0,
+      "interpretation": "synthetic review gate only; not biological evidence"
+    },
+    {
+      "capability": "A04",
+      "trials": 5000,
+      "seed": 42,
+      "mean_proxy": 0.417329,
+      "naive_accept_count": 3704,
+      "gated_accept_count": 0,
+      "naive_false_clear_count": 433,
+      "gated_false_clear_count": 0,
+      "interpretation": "synthetic review gate only; not biological evidence"
+    },
+    {
+      "capability": "A05",
+      "trials": 5000,
+      "seed": 42,
+      "mean_proxy": 0.41559,
+      "naive_accept_count": 4067,
+      "gated_accept_count": 0,
+      "naive_false_clear_count": 989,
+      "gated_false_clear_count": 0,
+      "interpretation": "synthetic review gate only; not biological evidence"
+    },
+    {
+      "capability": "A06",
+      "trials": 5000,
+      "seed": 42,
+      "mean_proxy": 0.305418,
+      "naive_accept_count": 4410,
+      "gated_accept_count": 139,
+      "naive_false_clear_count": 396,
+      "gated_false_clear_count": 0,
+      "interpretation": "synthetic review gate only; not biological evidence"
+    },
+    {
+      "capability": "A07",
+      "trials": 5000,
+      "seed": 42,
+      "mean_proxy": 0.610569,
+      "naive_accept_count": 2383,
+      "gated_accept_count": 0,
+      "naive_false_clear_count": 1045,
+      "gated_false_clear_count": 0,
+      "interpretation": "synthetic review gate only; not biological evidence"
+    },
+    {
+      "capability": "A08",
+      "trials": 5000,
+      "seed": 42,
+      "mean_proxy": 0.37031,
+      "naive_accept_count": 4568,
+      "gated_accept_count": 1915,
+      "naive_false_clear_count": 561,
+      "gated_false_clear_count": 0,
+      "interpretation": "synthetic review gate only; not biological evidence"
+    },
+    {
+      "capability": "A09",
+      "trials": 5000,
+      "seed": 42,
+      "mean_proxy": 0.322225,
+      "naive_accept_count": 4935,
+      "gated_accept_count": 183,
+      "naive_false_clear_count": 452,
+      "gated_false_clear_count": 0,
+      "interpretation": "synthetic review gate only; not biological evidence"
+    },
+    {
+      "capability": "A10",
+      "trials": 5000,
+      "seed": 42,
+      "mean_proxy": 0.718136,
+      "naive_accept_count": 1845,
+      "gated_accept_count": 0,
+      "naive_false_clear_count": 713,
+      "gated_false_clear_count": 0,
+      "interpretation": "synthetic review gate only; not biological evidence"
+    }
+  ]
+}

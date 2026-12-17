@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this repository as exploratory computational research only."
+title: "rWomb: Reproductive Autonomy and Regenerative Health Research"
+type: software
+authors:
+  - family-names: Ando
+    given-names: Gerard
+version: 0.1.0
+license: Apache-2.0
+repository-code: https://github.com/gando-code/rWomb

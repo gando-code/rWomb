@@ -1,1 +1,27 @@
-# rWomb
+# rWomb | Reproductive Autonomy & Regenerative Health Research
+
+An open, nonclinical research portfolio connecting ovarian reserve, reproductive tissue health, autonomy and systemic aging. The long-range vision is preserved as a map of falsifiable hypotheses; clinical efficacy, indefinite lifespan, infinite fertility, and zero-risk interventions are **not demonstrated**.
+
+## Start here
+- [Portfolio index](docs/00_Portfolio_Index.md)
+- [Institutional teaser](docs/01_Sovereign_Institutional_Teaser.md)
+- [Ten capability dossiers](docs/09_Capability_Dossiers.md)
+- [120-day pilot](docs/12_Pilot_Statement_of_Work.md)
+- [Assurance engine](docs/15_Assurance_Architecture.md)
+- [Research references](docs/13_Research_References.md)
+- [Governance](docs/10_Ethics_Governance.md)
+
+## Reproduce
+Python 3.11+; no runtime dependencies.
+```sh
+python -m pip install -r requirements-dev.txt
+ruff check .
+ruff format --check .
+PYTHONPATH=src python -m unittest discover -s tests -v
+PYTHONPATH=src python -m rwomb --trials 5000
+```
+Daily CI executes validation, not new scientific experiments. Results are dimensionless synthetic exercises only; code does not optimize or design biological treatments. This public repository contains no personal genomic data or clinical protocols.
+
+License: Apache-2.0 for original materials. See [IP strategy](docs/06_IP_Research_Security.md). No affiliations, endorsement or funding implied.
+
+[View the ten-panel concept atlas](docs/16_Visual_Storyboard.md) (AI-generated illustration; not evidence).
