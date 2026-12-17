@@ -46,6 +46,8 @@ jobs:
         run: |
           mkdir -p verification-output
           python scripts/readiness.py --output verification-output/readiness.json
+      - name: Institutional verification release evidence
+        run: python -m scripts.institutional
       - name: Python SAST (medium or higher)
         if: always()
         run: |

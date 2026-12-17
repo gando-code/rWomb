@@ -1,0 +1,30 @@
+name: Public scientific verification review
+description: Independent review of a mathematical subclaim or evidence record
+title: "[Review] "
+body:
+  - type: input
+    id: capability
+    attributes:
+      label: Original capability ID (A01–A10)
+    validations:
+      required: true
+  - type: textarea
+    id: finding
+    attributes:
+      label: Scope, assumptions, public evidence and reproducible finding
+      description: Include counterexamples and uncertainty; no biological protocols or private data.
+    validations:
+      required: true
+  - type: textarea
+    id: conflicts
+    attributes:
+      label: Conflicts and review limitations
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public scope
+      options:
+        - label: No private, genomic, patient, controlled or confidential data; no intervention instructions.
+          required: true

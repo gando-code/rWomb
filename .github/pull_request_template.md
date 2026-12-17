@@ -6,3 +6,5 @@
 - [ ] POA&M updated for unresolved findings; no control claimed without evidence.
 
 Review/approval: independent reviewer where available. A repository merge is not an ATO.
+
+- [ ] Institutional verification report reproduced; no scientific claim or approval inferred from synthetic results.

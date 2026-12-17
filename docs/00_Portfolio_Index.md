@@ -25,3 +25,5 @@
 | 17 Evidence and change control | Daily maintenance |
 
 The repository includes runnable Python, tests, a synthetic baseline, a capability registry and daily CI. No customer, investigator, regulator or government endorsement is implied.
+
+**Latest extension:** [v0.2 Institutional Verification Release](../institutional/README.md).

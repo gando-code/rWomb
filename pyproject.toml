@@ -1,6 +1,6 @@
 [project]
 name = "rwomb-research"
-version = "0.1.0"
+version = "0.2.0"
 description = "Synthetic, non-clinical reproductive-health research assurance"
 requires-python = ">=3.11"
 license = "Apache-2.0"

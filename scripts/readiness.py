@@ -191,9 +191,22 @@ def inventory_manifest(root: Path) -> dict[str, str]:
         "docs",
         "compliance",
         "assets",
+        "institutional",
     ):
         paths.extend((root / directory).rglob("*"))
-    allowed = {".md", ".py", ".json", ".csv", ".yml", ".yaml", ".txt", ".in", ".cff", ".png"}
+    allowed = {
+        ".md",
+        ".py",
+        ".json",
+        ".csv",
+        ".yml",
+        ".yaml",
+        ".txt",
+        ".in",
+        ".cff",
+        ".png",
+        ".toml",
+    }
     result = {}
     for path in sorted(paths):
         if path.is_symlink() or not path.is_file():
@@ -218,7 +231,7 @@ def make_sbom(packages: dict[str, str], lock_digest: str) -> dict:
             "component": {
                 "type": "application",
                 "name": "rwomb-research",
-                "version": "0.1.0",
+                "version": "0.2.0",
                 "bom-ref": "rwomb-research",
                 "description": "Python standard-library runtime",
             }

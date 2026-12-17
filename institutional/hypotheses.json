@@ -1,0 +1,140 @@
+[
+  {
+    "id": "A01",
+    "name": "Fractional-Chern Floquet Time-Crystal Bio-Metamaterials",
+    "testable_subclaim": "Energy ledger closes under stated boundaries",
+    "falsification": "A positive accounting residual invalidates the closed-ledger claim; unmodeled input may explain it.",
+    "evidence_needed": "Independent inert physical measurements and uncertainty budget",
+    "sources": [
+      "R01"
+    ],
+    "status": "unvalidated_hypothesis",
+    "dataset": "built_in_synthetic",
+    "review": "not_independently_reviewed"
+  },
+  {
+    "id": "A02",
+    "name": "Non-Abelian Anyonic Hydration Shells (Zero-Entropy Germline Stasis)",
+    "testable_subclaim": "Finite abstract memory can encode all candidate states",
+    "falsification": "More input states than memory states rules out lossless unique representation without additional assumptions.",
+    "evidence_needed": "Qualified thermodynamics and quantum-information review; no biological storage experiment",
+    "sources": [
+      "R01",
+      "R02"
+    ],
+    "status": "unvalidated_hypothesis",
+    "dataset": "built_in_synthetic",
+    "review": "not_independently_reviewed"
+  },
+  {
+    "id": "A03",
+    "name": "Morphogenetic Holographic Endometrial Transmutation (Acomys-Axolotl-Cetacean Fusion)",
+    "testable_subclaim": "Appearance implies functional recovery",
+    "falsification": "Counterexample has lower functional score despite stipulated appearance gain.",
+    "evidence_needed": "Independent review of reference outcomes and confounders, not cross-species manipulation",
+    "sources": [
+      "R03",
+      "R05"
+    ],
+    "status": "unvalidated_hypothesis",
+    "dataset": "built_in_synthetic",
+    "review": "not_independently_reviewed"
+  },
+  {
+    "id": "A04",
+    "name": "Piezo-Acoustic Prostaglandin Annihilators & On-Demand Myometrial Synth-Engines",
+    "testable_subclaim": "A scalar observation uniquely identifies a latent state",
+    "falsification": "Two stipulated states share an observation; unique identification fails.",
+    "evidence_needed": "Independent validation of observational measurement specificity",
+    "sources": [
+      "R04"
+    ],
+    "status": "unvalidated_hypothesis",
+    "dataset": "built_in_synthetic",
+    "review": "not_independently_reviewed"
+  },
+  {
+    "id": "A05",
+    "name": "Autonomous In Vivo Gametogenesis (IVG) Vascular Organoid Lattices",
+    "testable_subclaim": "Fixed resources permit unlimited slots",
+    "falsification": "Finite ledger cannot satisfy a count exceeding its stated capacity.",
+    "evidence_needed": "Review published reserve estimates and limits; no gamete creation",
+    "sources": [
+      "R02",
+      "R03",
+      "R05"
+    ],
+    "status": "unvalidated_hypothesis",
+    "dataset": "built_in_synthetic",
+    "review": "not_independently_reviewed"
+  },
+  {
+    "id": "A06",
+    "name": "Post-Neuro-Symbolic Closed-Loop Endocrine Homeostasis (HPO Decoupling)",
+    "testable_subclaim": "Equal average implies equal trajectory",
+    "falsification": "Distinct synthetic trajectories have identical mean.",
+    "evidence_needed": "Independent time-series identification and confounding review",
+    "sources": [
+      "R04",
+      "R07"
+    ],
+    "status": "unvalidated_hypothesis",
+    "dataset": "built_in_synthetic",
+    "review": "not_independently_reviewed"
+  },
+  {
+    "id": "A07",
+    "name": "Orthogonal Synthetic Microbiome & BiTE-Secreting Pelvic Immune Shield",
+    "testable_subclaim": "Aggregate accuracy guarantees class-level selectivity",
+    "falsification": "One class can have error above the toy threshold while aggregate performance appears acceptable.",
+    "evidence_needed": "Independent review of observational specificity and adverse outcomes; no organism engineering",
+    "sources": [
+      "R04",
+      "R05"
+    ],
+    "status": "unvalidated_hypothesis",
+    "dataset": "built_in_synthetic",
+    "review": "not_independently_reviewed"
+  },
+  {
+    "id": "A08",
+    "name": "Passive Brownian-Motion Base-Editor & Methylome-Locking Patrols",
+    "testable_subclaim": "An error-free checksum implies identical state",
+    "falsification": "Distinct abstract integers share parity.",
+    "evidence_needed": "Independent information-fidelity review; no biological sequences or editing",
+    "sources": [
+      "R01",
+      "R05"
+    ],
+    "status": "unvalidated_hypothesis",
+    "dataset": "built_in_synthetic",
+    "review": "not_independently_reviewed"
+  },
+  {
+    "id": "A09",
+    "name": "Orthogonal Mitochondrial Vaults & Archaeal T-Loop Telomere Knots",
+    "testable_subclaim": "Equal mean implies equal distribution",
+    "falsification": "Two abstract populations share a mean but differ in variance.",
+    "evidence_needed": "Independent review of heterogeneity and competing explanations",
+    "sources": [
+      "R07"
+    ],
+    "status": "unvalidated_hypothesis",
+    "dataset": "built_in_synthetic",
+    "review": "not_independently_reviewed"
+  },
+  {
+    "id": "A10",
+    "name": "Systemic Exosomal Longevity Broadcast (The Ovary as a Whole-Body Youth Engine)",
+    "testable_subclaim": "Pooled association identifies causal direction",
+    "falsification": "Synthetic stratified direction reverses the pooled association.",
+    "evidence_needed": "Independent causal design review with negative controls; no intervention",
+    "sources": [
+      "R04",
+      "R07"
+    ],
+    "status": "unvalidated_hypothesis",
+    "dataset": "built_in_synthetic",
+    "review": "not_independently_reviewed"
+  }
+]

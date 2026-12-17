@@ -31,3 +31,10 @@ License: Apache-2.0 for original materials. See [IP strategy](docs/06_IP_Researc
 [Original capability registry](research/canonical-v7.json): all ten original names retained without substituting the supporting research tracks. They are unvalidated hypotheses, not operational biological capabilities.
 
 [Cybersecurity authorization readiness package](compliance/README.md): NIST RMF planning, full preliminary LOW baseline inventory, OSCAL draft, hash-locked CI and security evidence. No ATO, CMMC, FedRAMP or independent assessment is claimed. No CUI/FCI, patient data, or clinical deployment.
+
+## Institutional verification v0.2.0
+[Start the institutional review](institutional/README.md). All ten original names remain
+unchanged; exact-arithmetic counterexamples and control evidence-availability checks are
+developer verification only. Run `PYTHONPATH=src python -m scripts.institutional` to produce
+the reproducible versioned report and SHA-256 digest. No scientific or security authorization
+claim is promoted by passing these checks.

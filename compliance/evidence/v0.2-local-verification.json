@@ -1,0 +1,144 @@
+{
+  "version": "0.2.0",
+  "scope": "Public built-in synthetic fixtures only",
+  "authorization": "NOT_AUTHORIZED",
+  "scientific_validation": "NONE",
+  "independent_assessment": false,
+  "local_tests_passed": 21,
+  "local_lint": "pass",
+  "benchmark_results": [
+    {
+      "adversarial_witness": "2",
+      "benchmark_pass": true,
+      "comparator": "-2",
+      "comparator_flagged": false,
+      "decision_rule": "flag strictly positive",
+      "id": "A01",
+      "metric": "unaccounted_output",
+      "scientific_status": "unvalidated_hypothesis",
+      "scope": "exact arithmetic counterexample to a toy inference only",
+      "witness_flagged": true
+    },
+    {
+      "adversarial_witness": "16",
+      "benchmark_pass": true,
+      "comparator": "-8",
+      "comparator_flagged": false,
+      "decision_rule": "flag strictly positive",
+      "id": "A02",
+      "metric": "storage_state_deficit",
+      "scientific_status": "unvalidated_hypothesis",
+      "scope": "exact arithmetic counterexample to a toy inference only",
+      "witness_flagged": true
+    },
+    {
+      "adversarial_witness": "3/10",
+      "benchmark_pass": true,
+      "comparator": "-1/10",
+      "comparator_flagged": false,
+      "decision_rule": "flag strictly positive",
+      "id": "A03",
+      "metric": "function_loss_despite_appearance_gain",
+      "scientific_status": "unvalidated_hypothesis",
+      "scope": "exact arithmetic counterexample to a toy inference only",
+      "witness_flagged": true
+    },
+    {
+      "adversarial_witness": "3/5",
+      "benchmark_pass": true,
+      "comparator": "0",
+      "comparator_flagged": false,
+      "decision_rule": "flag strictly positive",
+      "id": "A04",
+      "metric": "latent_spread_at_fixed_observation",
+      "scientific_status": "unvalidated_hypothesis",
+      "scope": "exact arithmetic counterexample to a toy inference only",
+      "witness_flagged": true
+    },
+    {
+      "adversarial_witness": "2",
+      "benchmark_pass": true,
+      "comparator": "-2",
+      "comparator_flagged": false,
+      "decision_rule": "flag strictly positive",
+      "id": "A05",
+      "metric": "capacity_excess",
+      "scientific_status": "unvalidated_hypothesis",
+      "scope": "exact arithmetic counterexample to a toy inference only",
+      "witness_flagged": true
+    },
+    {
+      "adversarial_witness": "3/5",
+      "benchmark_pass": true,
+      "comparator": "0",
+      "comparator_flagged": false,
+      "decision_rule": "flag strictly positive",
+      "id": "A06",
+      "metric": "trajectory_difference_at_equal_mean",
+      "scientific_status": "unvalidated_hypothesis",
+      "scope": "exact arithmetic counterexample to a toy inference only",
+      "witness_flagged": true
+    },
+    {
+      "adversarial_witness": "1/5",
+      "benchmark_pass": true,
+      "comparator": "0",
+      "comparator_flagged": false,
+      "decision_rule": "flag strictly positive",
+      "id": "A07",
+      "metric": "worst_class_error_above_toy_limit",
+      "scientific_status": "unvalidated_hypothesis",
+      "scope": "exact arithmetic counterexample to a toy inference only",
+      "witness_flagged": true
+    },
+    {
+      "adversarial_witness": "1",
+      "benchmark_pass": true,
+      "comparator": "0",
+      "comparator_flagged": false,
+      "decision_rule": "flag strictly positive",
+      "id": "A08",
+      "metric": "undetected_symbol_difference",
+      "scientific_status": "unvalidated_hypothesis",
+      "scope": "exact arithmetic counterexample to a toy inference only",
+      "witness_flagged": true
+    },
+    {
+      "adversarial_witness": "1/4",
+      "benchmark_pass": true,
+      "comparator": "0",
+      "comparator_flagged": false,
+      "decision_rule": "flag strictly positive",
+      "id": "A09",
+      "metric": "variance_at_equal_mean",
+      "scientific_status": "unvalidated_hypothesis",
+      "scope": "exact arithmetic counterexample to a toy inference only",
+      "witness_flagged": true
+    },
+    {
+      "adversarial_witness": "19/500",
+      "benchmark_pass": true,
+      "comparator": "-1/100",
+      "comparator_flagged": false,
+      "decision_rule": "flag strictly positive",
+      "id": "A10",
+      "metric": "negative_product_of_pooled_and_stratified_differences",
+      "scientific_status": "unvalidated_hypothesis",
+      "scope": "exact arithmetic counterexample to a toy inference only",
+      "witness_flagged": true
+    }
+  ],
+  "control_references_available": 149,
+  "formal_controls_assessed": 0,
+  "source_records": 7,
+  "bandit_medium_or_higher_findings": 0,
+  "pip_audit_known_vulnerabilities": 0,
+  "report_digest": {
+    "file": "institutional-v0.2.json",
+    "sha256": "df03397dedf55f873260c8b5e7536cfba0efffbf06ee70b26fe559150830322c"
+  },
+  "limitations": [
+    "Local checks only at creation; CI independently reruns on repository commits.",
+    "No biological effectiveness inference; no full NIST assessment."
+  ]
+}
