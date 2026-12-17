@@ -12,9 +12,9 @@ An open, nonclinical research portfolio connecting ovarian reserve, reproductive
 - [Governance](docs/10_Ethics_Governance.md)
 
 ## Reproduce
-Python 3.11+; no runtime dependencies.
+The synthetic runtime uses Python 3.11+ and no runtime dependencies. For the complete security and research test suite use Python 3.12 on Linux in an isolated virtual environment.
 ```sh
-python -m pip install -r requirements-dev.txt
+python -m pip install --only-binary=:all: --require-hashes -r requirements-security.txt
 ruff check .
 ruff format --check .
 PYTHONPATH=src python -m unittest discover -s tests -v

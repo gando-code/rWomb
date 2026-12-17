@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T05:56:47.508561+00:00",
+  "generated_utc": "2026-12-17T05:58:44.295384+00:00",
   "commit": null,
   "scope": "Developer-side structural and policy checks only",
   "authorization": "NOT_AUTHORIZED",
@@ -28,7 +28,7 @@
     "CITATION.cff": "a829433c2ac3199e5c0509433802e8d23da3bbbc606a4a35e95266e85ef41c2c",
     "CONTRIBUTING.md": "b34476f085970f8bf7ccd6c35646d8d13e861ed30630ca98622fc1f557e4d7c3",
     "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-    "README.md": "4f7145f067c700aa886a34381839356a4bb725d88d9cf01d403a172587604ea4",
+    "README.md": "6bcafecf40ea3ce9d4dfe01a1712d0b7077852ad5a972f117b076e0874d68c51",
     "SECURITY.md": "e55dbe1085257b93814209a5d35067e1a842c892c85bcc27dac602ba92d33f6e",
     "assets/capability-atlas.png": "b4608ede8acdd04097a9d0aab3b0ae661bb0802ab4dd590ff2a9e66b545d8e5c",
     "compliance/00_Executive_Authorization_Summary.md": "852d9a9651be9caad66a91f0fe6a414eb7daa838585819fcf1470793c3530a78",
