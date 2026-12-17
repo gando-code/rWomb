@@ -1,112 +1,132 @@
 [
   {
     "id": "A01",
-    "name": "Morphodynamic mechanical observatory",
+    "name": "Fractional-Chern Floquet Time-Crystal Bio-Metamaterials",
     "legacy": "Floquet time crystals, non-Hermitian phonon-magnonic scaffolds, piezoelectric damping",
     "architecture": "Passive mechanical modes cannot supply unlimited directed work. Test a powered, isolated benchtop transfer-function instrument before any tissue claim.",
     "test": "Measure frequency response, input/output energy and uncertainty on inert phantom against a conventional fixture.",
     "kill": "Reject net unaccounted output energy or no reproducible transfer discrimination; no human exposure.",
     "hrl": 0,
     "trl": 1,
-    "illustrative_cost": "$10\u201325k"
+    "illustrative_cost": "$10–25k",
+    "supporting_research_track": "Morphodynamic mechanical observatory",
+    "status": "original scientific hypothesis; no efficacy or safety demonstrated"
   },
   {
     "id": "A02",
-    "name": "Germline continuity archive",
+    "name": "Non-Abelian Anyonic Hydration Shells (Zero-Entropy Germline Stasis)",
     "legacy": "Quantum snapshots, extra-dimensional storage, isotope stabilization, anyonic hydration, spin-triplet vaults, trehalose vitrification and Dsup",
     "architecture": "No-cloning, finite memory and thermodynamic degradation constrain storage; archival continuity via verified records and existing biobanking research is distinct from reconstructing a cell.",
     "test": "Inject synthetic corruption and compare independent archive copies, parity, and recovery provenance.",
     "kill": "Reject if unrecoverable correlated loss is hidden, or archive is represented as a viable oocyte.",
     "hrl": 0,
     "trl": 2,
-    "illustrative_cost": "$5\u201315k"
+    "illustrative_cost": "$5–15k",
+    "supporting_research_track": "Germline continuity archive",
+    "status": "original scientific hypothesis; no efficacy or safety demonstrated"
   },
   {
     "id": "A03",
-    "name": "Endometrial renewal atlas",
+    "name": "Morphogenetic Holographic Endometrial Transmutation (Acomys-Axolotl-Cetacean Fusion)",
     "legacy": "Acomys/cetacean/axolotl resorption, blastema morphogenesis, bioelectric field guidance",
     "architecture": "Map repair, fibrosis and receptivity as competing outcomes in existing observational datasets and accredited ex vivo platforms; do not assume that menstruation is defective or that evolutionary transfer works.",
     "test": "Compare morphology and barrier recovery against time-matched reference data; use blinded scoring.",
     "kill": "Reject if apparent recovery masks proliferative atypia or loss of function; no reproductive use.",
     "hrl": 1,
     "trl": 1,
-    "illustrative_cost": "$15\u201340k"
+    "illustrative_cost": "$15–40k",
+    "supporting_research_track": "Endometrial renewal atlas",
+    "status": "original scientific hypothesis; no efficacy or safety demonstrated"
   },
   {
     "id": "A04",
-    "name": "Pelvic biomechanics and pain observatory",
+    "name": "Piezo-Acoustic Prostaglandin Annihilators & On-Demand Myometrial Synth-Engines",
     "legacy": "Prostaglandin sinks, DREADD, Piezo inhibition, on-demand labor",
     "architecture": "Separate observable force patterns from pain, perfusion and pregnancy outcomes. Nonclinical sensor analytics can help characterize existing models without targeting contraction in a person.",
     "test": "Quantify repeatability and calibration of simulated force traces against phantom ground truth.",
     "kill": "Reject if sensor uncertainty dominates signal; never infer absence of pain or safe labor from force alone.",
     "hrl": 1,
     "trl": 1,
-    "illustrative_cost": "$8\u201320k"
+    "illustrative_cost": "$8–20k",
+    "supporting_research_track": "Pelvic biomechanics and pain observatory",
+    "status": "original scientific hypothesis; no efficacy or safety demonstrated"
   },
   {
     "id": "A05",
-    "name": "Follicular niche and reserve accounting",
+    "name": "Autonomous In Vivo Gametogenesis (IVG) Vascular Organoid Lattices",
     "legacy": "Endogenous IVG, stem-cell replacement, vascularized silk/elastin scaffolds, finite reserve preservation",
     "architecture": "Use independent compartment counts, spatial resource limits and existing non-reproductive models; long-term ex vivo gamete competence remains an unresolved prerequisite, not a deliverable.",
     "test": "Benchmark predicted finite capacity against published 3D follicle counts and uncertainty ranges.",
     "kill": "Reject infinite capacity, unverified cell identity or count-only fertility claims; no gamete generation or fertilization.",
     "hrl": 1,
     "trl": 1,
-    "illustrative_cost": "$20\u201360k"
+    "illustrative_cost": "$20–60k",
+    "supporting_research_track": "Follicular niche and reserve accounting",
+    "status": "original scientific hypothesis; no efficacy or safety demonstrated"
   },
   {
     "id": "A06",
-    "name": "Endocrine trajectory and choice simulator",
+    "name": "Post-Neuro-Symbolic Closed-Loop Endocrine Homeostasis (HPO Decoupling)",
     "legacy": "HPO decoupling, opto-acoustic gating, molecular active inference, steady-state hormones",
     "architecture": "Model time-dependent and individualized hormone trajectories as observational research, not an automated controller. Preserve optionality and consider confounding, tissue-specific effect and risk.",
     "test": "Hold out entire synthetic cohorts and test lag, misclassification, and calibration.",
     "kill": "Reject if age/medication confounding or distribution shift breaks reliability; no hormone recommendations.",
     "hrl": 1,
     "trl": 2,
-    "illustrative_cost": "$10\u201330k"
+    "illustrative_cost": "$10–30k",
+    "supporting_research_track": "Endocrine trajectory and choice simulator",
+    "status": "original scientific hypothesis; no efficacy or safety demonstrated"
   },
   {
     "id": "A07",
-    "name": "Pelvic inflammatory ecosystem evidence layer",
+    "name": "Orthogonal Synthetic Microbiome & BiTE-Secreting Pelvic Immune Shield",
     "legacy": "IL-11/TGF-beta fibrosis concepts, engineered Lactobacillus, BiTE immune shields",
-    "architecture": "Analyze host\u2013environment associations using public aggregate data and uncertainty; immune selectivity, ecology and containment are unsolved. No organism engineering or targeted immune interventions.",
+    "architecture": "Analyze host–environment associations using public aggregate data and uncertainty; immune selectivity, ecology and containment are unsolved. No organism engineering or targeted immune interventions.",
     "test": "Compare barrier and inflammation markers from published observations; report confounding and missingness.",
     "kill": "Reject if selectivity cannot be established or adverse immune effects omitted; no engineered organisms.",
     "hrl": 1,
     "trl": 1,
-    "illustrative_cost": "$10\u201335k"
+    "illustrative_cost": "$10–35k",
+    "supporting_research_track": "Pelvic inflammatory ecosystem evidence layer",
+    "status": "original scientific hypothesis; no efficacy or safety demonstrated"
   },
   {
     "id": "A08",
-    "name": "Sequence and epigenomic provenance verifier",
+    "name": "Passive Brownian-Motion Base-Editor & Methylome-Locking Patrols",
     "legacy": "Brownian base-editors, methylome locking, cohesin/Shugoshin, zero-energy repair",
     "architecture": "Treat fidelity as a measurement and error-provenance problem; stable epigenomic patterns change normally through development. No mutation repair or permanent editing instructions.",
     "test": "Detect intentionally corrupted synthetic strings; audit false-clear/false-hold rates, independent of genomic sequences.",
     "kill": "Reject zero-energy error correction or claims that normal methylation can be frozen; no human sequence or editing design.",
     "hrl": 0,
     "trl": 2,
-    "illustrative_cost": "$5\u201315k"
+    "illustrative_cost": "$5–15k",
+    "supporting_research_track": "Sequence and epigenomic provenance verifier",
+    "status": "original scientific hypothesis; no efficacy or safety demonstrated"
   },
   {
     "id": "A09",
-    "name": "Organelle competence and cohesion observatory",
+    "name": "Orthogonal Mitochondrial Vaults & Archaeal T-Loop Telomere Knots",
     "legacy": "Mitochondrial vaults, archaea T-loop knots, glyoxylate bypass, ROS-free metabolic torpor",
     "architecture": "Track heterogeneity, energy budget and morphology via aggregate literature or qualified ex vivo collaboration; mitochondria and regulated redox signals are essential.",
     "test": "Blind comparator models for aggregate mitochondrial heterogeneity and chromosome imaging proxies.",
     "kill": "Reject perfect mutation-free claims or loss of function disguised as dormancy; no intervention experiments.",
     "hrl": 1,
     "trl": 1,
-    "illustrative_cost": "$15\u201340k"
+    "illustrative_cost": "$15–40k",
+    "supporting_research_track": "Organelle competence and cohesion observatory",
+    "status": "original scientific hypothesis; no efficacy or safety demonstrated"
   },
   {
     "id": "A10",
-    "name": "Systemic regenerative healthspan causal atlas",
+    "name": "Systemic Exosomal Longevity Broadcast (The Ovary as a Whole-Body Youth Engine)",
     "legacy": "Exosomal youth broadcast, reproductive lifespan as longevity driver, pelvic regenerative target morphology",
     "architecture": "Quantify competing causal pathways from reproductive aging to bone, vascular, cognitive and other health outcomes; do not equate association with benefit from delaying menopause.",
     "test": "Preregister causal hypotheses, negative controls and sensitivity bounds using aggregate observational evidence.",
     "kill": "Reject benefit if plausible confounding reverses effect or cancer and other harms are unmeasured; no human treatment.",
     "hrl": 1,
     "trl": 2,
-    "illustrative_cost": "$15\u201345k"
+    "illustrative_cost": "$15–45k",
+    "supporting_research_track": "Systemic regenerative healthspan causal atlas",
+    "status": "original scientific hypothesis; no efficacy or safety demonstrated"
   }
 ]

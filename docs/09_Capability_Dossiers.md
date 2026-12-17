@@ -1,9 +1,11 @@
-# Ten frontier capability dossiers and concept lineage
+# Ten canonical v7.0 frontier capability dossiers and concept lineage
 
 **rWomb | Institutional research edition | 2026-12-16 | v0.1**
 
 Original concepts are preserved as hypotheses or physical-limit challenges, not represented as demonstrated capabilities. The proposed first-stage targets below are nonclinical observability/verification architectures. HRL/TRL scores are provisional for the research artifact, not the original intervention. Costs are overlapping alternatives, not an additive budget.
-## A01 — Morphodynamic mechanical observatory
+## A01 — Fractional-Chern Floquet Time-Crystal Bio-Metamaterials
+
+**Existing supporting research track:** Morphodynamic mechanical observatory.
 
 **Lineage:** Floquet time crystals, non-Hermitian phonon-magnonic scaffolds, piezoelectric damping.
 
@@ -17,7 +19,9 @@ Original concepts are preserved as hypotheses or physical-limit challenges, not 
 
 **Simulation:** scenario A01 in the assurance engine; dimensionless toy outputs only.
 
-## A02 — Germline continuity archive
+## A02 — Non-Abelian Anyonic Hydration Shells (Zero-Entropy Germline Stasis)
+
+**Existing supporting research track:** Germline continuity archive.
 
 **Lineage:** Quantum snapshots, extra-dimensional storage, isotope stabilization, anyonic hydration, spin-triplet vaults, trehalose vitrification and Dsup.
 
@@ -31,7 +35,9 @@ Original concepts are preserved as hypotheses or physical-limit challenges, not 
 
 **Simulation:** scenario A02 in the assurance engine; dimensionless toy outputs only.
 
-## A03 — Endometrial renewal atlas
+## A03 — Morphogenetic Holographic Endometrial Transmutation (Acomys-Axolotl-Cetacean Fusion)
+
+**Existing supporting research track:** Endometrial renewal atlas.
 
 **Lineage:** Acomys/cetacean/axolotl resorption, blastema morphogenesis, bioelectric field guidance.
 
@@ -45,7 +51,9 @@ Original concepts are preserved as hypotheses or physical-limit challenges, not 
 
 **Simulation:** scenario A03 in the assurance engine; dimensionless toy outputs only.
 
-## A04 — Pelvic biomechanics and pain observatory
+## A04 — Piezo-Acoustic Prostaglandin Annihilators & On-Demand Myometrial Synth-Engines
+
+**Existing supporting research track:** Pelvic biomechanics and pain observatory.
 
 **Lineage:** Prostaglandin sinks, DREADD, Piezo inhibition, on-demand labor.
 
@@ -59,7 +67,9 @@ Original concepts are preserved as hypotheses or physical-limit challenges, not 
 
 **Simulation:** scenario A04 in the assurance engine; dimensionless toy outputs only.
 
-## A05 — Follicular niche and reserve accounting
+## A05 — Autonomous In Vivo Gametogenesis (IVG) Vascular Organoid Lattices
+
+**Existing supporting research track:** Follicular niche and reserve accounting.
 
 **Lineage:** Endogenous IVG, stem-cell replacement, vascularized silk/elastin scaffolds, finite reserve preservation.
 
@@ -73,7 +83,9 @@ Original concepts are preserved as hypotheses or physical-limit challenges, not 
 
 **Simulation:** scenario A05 in the assurance engine; dimensionless toy outputs only.
 
-## A06 — Endocrine trajectory and choice simulator
+## A06 — Post-Neuro-Symbolic Closed-Loop Endocrine Homeostasis (HPO Decoupling)
+
+**Existing supporting research track:** Endocrine trajectory and choice simulator.
 
 **Lineage:** HPO decoupling, opto-acoustic gating, molecular active inference, steady-state hormones.
 
@@ -87,7 +99,9 @@ Original concepts are preserved as hypotheses or physical-limit challenges, not 
 
 **Simulation:** scenario A06 in the assurance engine; dimensionless toy outputs only.
 
-## A07 — Pelvic inflammatory ecosystem evidence layer
+## A07 — Orthogonal Synthetic Microbiome & BiTE-Secreting Pelvic Immune Shield
+
+**Existing supporting research track:** Pelvic inflammatory ecosystem evidence layer.
 
 **Lineage:** IL-11/TGF-beta fibrosis concepts, engineered Lactobacillus, BiTE immune shields.
 
@@ -101,7 +115,9 @@ Original concepts are preserved as hypotheses or physical-limit challenges, not 
 
 **Simulation:** scenario A07 in the assurance engine; dimensionless toy outputs only.
 
-## A08 — Sequence and epigenomic provenance verifier
+## A08 — Passive Brownian-Motion Base-Editor & Methylome-Locking Patrols
+
+**Existing supporting research track:** Sequence and epigenomic provenance verifier.
 
 **Lineage:** Brownian base-editors, methylome locking, cohesin/Shugoshin, zero-energy repair.
 
@@ -115,7 +131,9 @@ Original concepts are preserved as hypotheses or physical-limit challenges, not 
 
 **Simulation:** scenario A08 in the assurance engine; dimensionless toy outputs only.
 
-## A09 — Organelle competence and cohesion observatory
+## A09 — Orthogonal Mitochondrial Vaults & Archaeal T-Loop Telomere Knots
+
+**Existing supporting research track:** Organelle competence and cohesion observatory.
 
 **Lineage:** Mitochondrial vaults, archaea T-loop knots, glyoxylate bypass, ROS-free metabolic torpor.
 
@@ -129,7 +147,9 @@ Original concepts are preserved as hypotheses or physical-limit challenges, not 
 
 **Simulation:** scenario A09 in the assurance engine; dimensionless toy outputs only.
 
-## A10 — Systemic regenerative healthspan causal atlas
+## A10 — Systemic Exosomal Longevity Broadcast (The Ovary as a Whole-Body Youth Engine)
+
+**Existing supporting research track:** Systemic regenerative healthspan causal atlas.
 
 **Lineage:** Exosomal youth broadcast, reproductive lifespan as longevity driver, pelvic regenerative target morphology.
 

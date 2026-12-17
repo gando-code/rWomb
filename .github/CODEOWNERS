@@ -1,0 +1,5 @@
+# Review ownership designation; does not activate branch protection by itself.
+* @gando-code
+/.github/ @gando-code
+/compliance/ @gando-code
+/research/ @gando-code

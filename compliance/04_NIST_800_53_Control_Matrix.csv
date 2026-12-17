@@ -1,0 +1,150 @@
+control_id,status,implementation_note,evidence_path,assessment,owner
+ac-1,partial,Policy draft,13_Data_Privacy_and_Handling.md,not independently assessed,TBD sponsor/maintainer
+ac-2,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+ac-3,partial,CI least privilege; account enforcement unverified,../.github/workflows/assurance.yml,not independently assessed,TBD sponsor/maintainer
+ac-7,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+ac-8,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ac-14,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ac-17,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+ac-18,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ac-19,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ac-20,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ac-22,partial,Public data boundary policy,13_Data_Privacy_and_Handling.md,not independently assessed,TBD sponsor/maintainer
+at-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+at-2,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+at-2.2,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+at-3,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+at-4,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+au-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+au-2,partial,CI event evidence limited; platform audit not assessed,08_Continuous_Monitoring_Strategy.md,not independently assessed,TBD sponsor/maintainer
+au-3,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+au-4,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+au-5,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+au-6,partial,Review strategy; reviewer pending,08_Continuous_Monitoring_Strategy.md,not independently assessed,TBD sponsor/maintainer
+au-8,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+au-9,partial,SHA manifest; platform log controls unassessed,../scripts/readiness.py,not independently assessed,TBD sponsor/maintainer
+au-11,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+au-12,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ca-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ca-2,partial,Developer-only assessment plan,05_Security_Assessment_Plan.md,not independently assessed,TBD sponsor/maintainer
+ca-3,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ca-5,partial,Open POA&M register,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ca-6,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+ca-7,partial,Monitoring CI configured; execution verification pending,08_Continuous_Monitoring_Strategy.md,not independently assessed,TBD sponsor/maintainer
+ca-7.4,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ca-9,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+cm-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+cm-2,partial,Version-controlled baseline,15_Configuration_Management_Plan.md,not independently assessed,TBD sponsor/maintainer
+cm-4,partial,Proposed impact review procedure,15_Configuration_Management_Plan.md,not independently assessed,TBD sponsor/maintainer
+cm-5,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+cm-6,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+cm-7,partial,Read-only CI and no service listeners in scope,02_System_Architecture_and_Boundary.md,not independently assessed,TBD sponsor/maintainer
+cm-8,partial,Logical inventory and BOM draft,02_System_Architecture_and_Boundary.md,not independently assessed,TBD sponsor/maintainer
+cm-10,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+cm-11,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+cp-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+cp-2,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+cp-3,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+cp-4,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+cp-9,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+cp-10,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+ia-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ia-2,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+ia-2.1,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+ia-2.2,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+ia-2.8,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ia-2.12,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ia-4,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ia-5,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+ia-5.1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ia-6,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ia-7,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ia-8,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ia-8.1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ia-8.2,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ia-8.4,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ia-11,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ir-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ir-2,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ir-4,partial,Response procedure drafted; unexercised,09_Incident_Response_Plan.md,not independently assessed,TBD sponsor/maintainer
+ir-5,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ir-6,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+ir-7,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ir-8,partial,Incident plan drafted,09_Incident_Response_Plan.md,not independently assessed,TBD sponsor/maintainer
+ma-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ma-2,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ma-4,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ma-5,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+mp-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+mp-2,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+mp-6,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+mp-7,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pe-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pe-2,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pe-3,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pe-6,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pe-8,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pe-12,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pe-13,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pe-14,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pe-15,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pe-16,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pl-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pl-2,partial,SSP draft,01_System_Security_Plan.md,not independently assessed,TBD sponsor/maintainer
+pl-4,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pl-4.1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pl-10,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+pl-11,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ps-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ps-2,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ps-3,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ps-4,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ps-5,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ps-6,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ps-7,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ps-8,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ps-9,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ra-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ra-2,partial,Preliminary impact classification,03_FIPS_199_Security_Categorization.md,not independently assessed,TBD sponsor/maintainer
+ra-3,partial,Threat model draft,14_Threat_Model.md,not independently assessed,TBD sponsor/maintainer
+ra-3.1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ra-5,partial,Vulnerability scans configured; results tracked separately,../.github/workflows/assurance.yml,not independently assessed,TBD sponsor/maintainer
+ra-5.2,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ra-5.11,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+ra-7,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+sa-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sa-2,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sa-3,partial,Review and development evidence process,15_Configuration_Management_Plan.md,not independently assessed,TBD sponsor/maintainer
+sa-4,partial,Supply-chain handling guidance only,12_Supply_Chain_Risk_Management.md,not independently assessed,TBD sponsor/maintainer
+sa-4.10,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sa-5,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sa-8,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sa-9,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sa-22,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sc-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sc-5,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sc-7,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+sc-12,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+sc-13,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+sc-15,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sc-20,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sc-21,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sc-22,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sc-39,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+si-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+si-2,partial,Dependency scan and update process,../.github/dependabot.yml,not independently assessed,TBD sponsor/maintainer
+si-3,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+si-4,partial,CI monitoring limited to source and tooling,08_Continuous_Monitoring_Strategy.md,not independently assessed,TBD sponsor/maintainer
+si-5,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+si-12,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sr-1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sr-2,partial,Supply-chain risk management plan,12_Supply_Chain_Risk_Management.md,not independently assessed,TBD sponsor/maintainer
+sr-2.1,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer
+sr-3,partial,"Hash-locked tooling, SHA-pinned workflow",../requirements-security.txt,not independently assessed,TBD sponsor/maintainer
+sr-5,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+sr-8,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+sr-10,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+sr-11,partial,Dependency integrity hashes; artifact signing not established,12_Supply_Chain_Risk_Management.md,not independently assessed,TBD sponsor/maintainer
+sr-11.1,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+sr-11.2,planned,Sponsor/owner evidence and control-specific assessment required,16_Authorization_Readiness_Checklist.md,not independently assessed,TBD sponsor/maintainer
+sr-12,unassessed,No control-specific assessment; assign responsibility and confirm applicability,07_POAM.csv,not independently assessed,TBD sponsor/maintainer

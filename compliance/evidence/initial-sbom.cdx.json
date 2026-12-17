@@ -1,0 +1,524 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:74e42ac9-a5e5-5e87-a331-3ad75b6a3ce5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "rwomb-research",
+      "version": "0.1.0",
+      "bom-ref": "rwomb-research",
+      "description": "Python standard-library runtime"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "attrs",
+      "version": "26.1.0",
+      "purl": "pkg:pypi/attrs@26.1.0",
+      "bom-ref": "tool:attrs@26.1.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "bandit",
+      "version": "1.9.4",
+      "purl": "pkg:pypi/bandit@1.9.4",
+      "bom-ref": "tool:bandit@1.9.4",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "boolean-py",
+      "version": "5.0",
+      "purl": "pkg:pypi/boolean-py@5.0",
+      "bom-ref": "tool:boolean-py@5.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cachecontrol",
+      "version": "0.15.0",
+      "purl": "pkg:pypi/cachecontrol@0.15.0",
+      "bom-ref": "tool:cachecontrol@0.15.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "purl": "pkg:pypi/certifi@2026.11.20",
+      "bom-ref": "tool:certifi@2026.11.20",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "purl": "pkg:pypi/charset-normalizer@3.5.3",
+      "bom-ref": "tool:charset-normalizer@3.5.3",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cyclonedx-python-lib",
+      "version": "11.14.0",
+      "purl": "pkg:pypi/cyclonedx-python-lib@11.14.0",
+      "bom-ref": "tool:cyclonedx-python-lib@11.14.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "defusedxml",
+      "version": "0.7.1",
+      "purl": "pkg:pypi/defusedxml@0.7.1",
+      "bom-ref": "tool:defusedxml@0.7.1",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "filelock",
+      "version": "4.6.1",
+      "purl": "pkg:pypi/filelock@4.6.1",
+      "bom-ref": "tool:filelock@4.6.1",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "idna",
+      "version": "3.22",
+      "purl": "pkg:pypi/idna@3.22",
+      "bom-ref": "tool:idna@3.22",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "purl": "pkg:pypi/jsonschema@4.26.0",
+      "bom-ref": "tool:jsonschema@4.26.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "purl": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "bom-ref": "tool:jsonschema-specifications@2025.9.1",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "license-expression",
+      "version": "30.4.4",
+      "purl": "pkg:pypi/license-expression@30.4.4",
+      "bom-ref": "tool:license-expression@30.4.4",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "markdown-it-py",
+      "version": "4.4.0",
+      "purl": "pkg:pypi/markdown-it-py@4.4.0",
+      "bom-ref": "tool:markdown-it-py@4.4.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "purl": "pkg:pypi/mdurl@0.1.2",
+      "bom-ref": "tool:mdurl@0.1.2",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "msgpack",
+      "version": "1.2.4",
+      "purl": "pkg:pypi/msgpack@1.2.4",
+      "bom-ref": "tool:msgpack@1.2.4",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "packageurl-python",
+      "version": "0.17.6",
+      "purl": "pkg:pypi/packageurl-python@0.17.6",
+      "bom-ref": "tool:packageurl-python@0.17.6",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "packaging",
+      "version": "26.4",
+      "purl": "pkg:pypi/packaging@26.4",
+      "bom-ref": "tool:packaging@26.4",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pip",
+      "version": "26.3.1",
+      "purl": "pkg:pypi/pip@26.3.1",
+      "bom-ref": "tool:pip@26.3.1",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pip-api",
+      "version": "0.0.35",
+      "purl": "pkg:pypi/pip-api@0.0.35",
+      "bom-ref": "tool:pip-api@0.0.35",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pip-audit",
+      "version": "2.10.1",
+      "purl": "pkg:pypi/pip-audit@2.10.1",
+      "bom-ref": "tool:pip-audit@2.10.1",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pip-requirements-parser",
+      "version": "32.0.1",
+      "purl": "pkg:pypi/pip-requirements-parser@32.0.1",
+      "bom-ref": "tool:pip-requirements-parser@32.0.1",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "platformdirs",
+      "version": "4.15.1",
+      "purl": "pkg:pypi/platformdirs@4.15.1",
+      "bom-ref": "tool:platformdirs@4.15.1",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "py-serializable",
+      "version": "2.2.0",
+      "purl": "pkg:pypi/py-serializable@2.2.0",
+      "bom-ref": "tool:py-serializable@2.2.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pygments",
+      "version": "2.21.0",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "bom-ref": "tool:pygments@2.21.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pyparsing",
+      "version": "3.3.4",
+      "purl": "pkg:pypi/pyparsing@3.3.4",
+      "bom-ref": "tool:pyparsing@3.3.4",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pyyaml",
+      "version": "6.0.3",
+      "purl": "pkg:pypi/pyyaml@6.0.3",
+      "bom-ref": "tool:pyyaml@6.0.3",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "referencing",
+      "version": "0.37.0",
+      "purl": "pkg:pypi/referencing@0.37.0",
+      "bom-ref": "tool:referencing@0.37.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "regex",
+      "version": "2026.12.10",
+      "purl": "pkg:pypi/regex@2026.12.10",
+      "bom-ref": "tool:regex@2026.12.10",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "requests",
+      "version": "2.34.2",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "bom-ref": "tool:requests@2.34.2",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rich",
+      "version": "15.0.0",
+      "purl": "pkg:pypi/rich@15.0.0",
+      "bom-ref": "tool:rich@15.0.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "purl": "pkg:pypi/rpds-py@2026.9.1",
+      "bom-ref": "tool:rpds-py@2026.9.1",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ruff",
+      "version": "0.17.7",
+      "purl": "pkg:pypi/ruff@0.17.7",
+      "bom-ref": "tool:ruff@0.17.7",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "sortedcontainers",
+      "version": "2.4.0",
+      "purl": "pkg:pypi/sortedcontainers@2.4.0",
+      "bom-ref": "tool:sortedcontainers@2.4.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "stevedore",
+      "version": "5.10.0",
+      "purl": "pkg:pypi/stevedore@5.10.0",
+      "bom-ref": "tool:stevedore@5.10.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tomli",
+      "version": "2.5.0",
+      "purl": "pkg:pypi/tomli@2.5.0",
+      "bom-ref": "tool:tomli@2.5.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tomli-w",
+      "version": "1.2.0",
+      "purl": "pkg:pypi/tomli-w@1.2.0",
+      "bom-ref": "tool:tomli-w@1.2.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "bom-ref": "tool:typing-extensions@4.16.0",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "urllib3",
+      "version": "2.8.1",
+      "purl": "pkg:pypi/urllib3@2.8.1",
+      "bom-ref": "tool:urllib3@2.8.1",
+      "properties": [
+        {
+          "name": "rwomb:scope",
+          "value": "development/security tooling"
+        }
+      ]
+    }
+  ]
+}

@@ -1,25 +1,106 @@
-name: Research assurance
+name: Research and security assurance
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
   schedule:
     - cron: '23 16 * * *'
 permissions:
   contents: read
+concurrency:
+  group: assurance-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
-  check:
-    runs-on: ubuntu-latest
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      PYTHONPATH: src
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6 resolved
         with:
           python-version: '3.12'
-      - run: python -m pip install ruff==0.17.7
-      - run: ruff check . && ruff format --check .
-      - run: PYTHONPATH=src python -m unittest discover -s tests -v
-      - run: PYTHONPATH=src python -m rwomb --trials 5000 > daily-report.json
-      - uses: actions/upload-artifact@v4
+      - name: Install hash-locked security tools
+        run: |
+          python -m pip install --only-binary=:all: --require-hashes -r requirements-security.txt
+      - name: Validate GitHub Actions with checksum-pinned actionlint
+        run: |
+          tempdir="$(mktemp -d)"
+          trap 'rm -rf "$tempdir"' EXIT
+          curl -fsSL --retry 3 --max-time 90 https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz -o "$tempdir/actionlint.tar.gz"
+          echo "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8  $tempdir/actionlint.tar.gz" | sha256sum -c -
+          tar -xzf "$tempdir/actionlint.tar.gz" -C "$tempdir" actionlint
+          "$tempdir/actionlint" .github/workflows/*.yml
+      - name: Lint and format
+        run: ruff check . && ruff format --check .
+      - name: Regression and evidence-policy tests
+        run: python -m unittest discover -s tests -v
+      - name: Generate security evidence, validate OSCAL and baseline mapping
+        if: always()
+        run: |
+          mkdir -p verification-output
+          python scripts/readiness.py --output verification-output/readiness.json
+      - name: Python SAST (medium or higher)
+        if: always()
+        run: |
+          mkdir -p verification-output
+          bandit -r src scripts -ll -ii -f json -o verification-output/bandit.json
+      - name: Audit locked Python build and analysis dependencies
+        if: always()
+        run: |
+          mkdir -p verification-output
+          pip-audit --strict --require-hashes --disable-pip -r requirements-security.txt -f json -o verification-output/pip-audit.json
+      - name: Reproduce nonclinical simulations
+        if: always()
+        run: |
+          mkdir -p verification-output
+          python -m rwomb --trials 5000 > verification-output/synthetic-assurance.json
+      - name: Upload review evidence (public-safe, no credentials)
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: synthetic-assurance-report
-          path: daily-report.json
+          name: readiness-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: verification-output/
+          retention-days: 30
+          if-no-files-found: error
+  secrets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Scan full history and worktree with checksum-pinned Gitleaks
+        run: |
+          tempdir="$(mktemp -d)"
+          trap 'rm -rf "$tempdir"' EXIT
+          curl -fsSL --retry 3 --max-time 90 https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o "$tempdir/gitleaks.tar.gz"
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  $tempdir/gitleaks.tar.gz" | sha256sum -c -
+          tar -xzf "$tempdir/gitleaks.tar.gz" -C "$tempdir" gitleaks
+          "$tempdir/gitleaks" git --redact=100 --no-banner --log-opts="--all"
+          "$tempdir/gitleaks" dir --redact=100 --no-banner .
+  attest:
+    # No checkout, shell execution or write token exposed to fork PR jobs.
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'schedule')
+    needs: [verify, secrets]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: readiness-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: attested
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4
+        with:
+          subject-path: 'attested/*.json'

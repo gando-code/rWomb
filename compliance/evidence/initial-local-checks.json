@@ -1,0 +1,54 @@
+{
+  "scope": "Local public worktree snapshot; not independent assessment; no remote CI claimed",
+  "authorization": "NOT_AUTHORIZED",
+  "manifest": "initial-readiness.json",
+  "checks": [
+    {
+      "name": "Ruff 0.17.7 check and format",
+      "status": "pass"
+    },
+    {
+      "name": "Python unittest",
+      "status": "pass",
+      "tests": 9
+    },
+    {
+      "name": "OSCAL 1.1.3 structural validation and baseline parity",
+      "status": "pass",
+      "controls": 149
+    },
+    {
+      "name": "Bandit 1.9.4 medium+ severity/confidence",
+      "status": "pass",
+      "findings": 0,
+      "errors": 0
+    },
+    {
+      "name": "pip-audit 2.10.1 hash-locked tool dependencies",
+      "status": "pass",
+      "packages": 39,
+      "known_vulnerabilities": 0,
+      "skipped": 0
+    },
+    {
+      "name": "Gitleaks 8.30.1 worktree only",
+      "status": "pass",
+      "findings": 0
+    },
+    {
+      "name": "Actionlint 1.7.12",
+      "status": "pass",
+      "workflow_files": 4
+    },
+    {
+      "name": "CodeQL, Scorecard, remote attestations, history secrets scan",
+      "status": "configured; remote execution pending"
+    }
+  ],
+  "tool_output_sha256": {
+    "bandit.json": "a81db46f85e317039d2d43ccc69a6a61afc7b24fb8cf66586f2ea808fe893722",
+    "pip-audit.json": "715480425ec7f16812f3c2d94829bc6f80cf9f32f28486d31e8065a9ce80c77b",
+    "gitleaks.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "limitations": "No repository account settings verified; no penetration test or federal system assessment. Known-vulnerability results reflect point-in-time advisory data."
+}

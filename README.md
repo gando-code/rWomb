@@ -25,3 +25,9 @@ Daily CI executes validation, not new scientific experiments. Results are dimens
 License: Apache-2.0 for original materials. See [IP strategy](docs/06_IP_Research_Security.md). No affiliations, endorsement or funding implied.
 
 [View the ten-panel concept atlas](docs/16_Visual_Storyboard.md) (AI-generated illustration; not evidence).
+
+## Canonical v7.0 hypotheses and cybersecurity readiness
+
+[Original capability registry](research/canonical-v7.json): all ten original names retained without substituting the supporting research tracks. They are unvalidated hypotheses, not operational biological capabilities.
+
+[Cybersecurity authorization readiness package](compliance/README.md): NIST RMF planning, full preliminary LOW baseline inventory, OSCAL draft, hash-locked CI and security evidence. No ATO, CMMC, FedRAMP or independent assessment is claimed. No CUI/FCI, patient data, or clinical deployment.

@@ -1,0 +1,11 @@
+id,severity,finding,remediation,owner,milestone,status
+P01,High,Authorization scope / sponsor absent,"Assign sponsor, system owner, ISSO, SCA and AO; confirm boundary and category",Sponsor TBD,Before government deployment,open
+P02,High,Account settings unverified,"Verify MFA, access, push protection, branch rules and reporting privately",Maintainer,Before external pilot,open
+P03,High,No independent assessment,Assess applicable objectives and evidence under sponsor-selected 800-53A plan,SCA TBD,Before authorization decision,open
+P04,High,Provider common controls and interconnections unassessed,Review provider/host environment and control inheritance; no assumed authorization,Sponsor TBD,Before government deployment,open
+P05,Medium,Full control inventory unassessed or partially addressed,Tailor baseline; assess each control/parameter and resolve gaps with sponsor,ISSO TBD,Before authorization package,open
+P06,Medium,Remote CI and scanner results not established,"Verify runs, triage alerts, record non-passing results and fix",Maintainer,Before external pilot,open
+P07,Medium,No signed release/attestations or reviewed continuity exercise,"Test recovery, enable artifact provenance according to sponsor policy",Maintainer,Before operational use,open
+P08,High,Restricted information boundary not authorized,Do not accept CUI/FCI/PII/PHI or controlled data; establish separate environment if required,Sponsor TBD,Before scope expansion,open
+P09,Medium,OSCAL semantics / profile resolution not fully verified,"Resolve full NIST catalog; map control statements, parameters and roles",ISSO TBD,Before sponsor submission,open
+P10,Medium,No independent reviewer / settings enforcement evidence,Identify reviewer and configure PR and required checks without blocking valid work,Maintainer,Before external pilot,open

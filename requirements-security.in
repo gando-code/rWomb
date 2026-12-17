@@ -1,0 +1,6 @@
+ruff==0.17.7
+bandit==1.9.4
+pip-audit==2.10.1
+PyYAML==6.0.3
+jsonschema==4.26.0
+regex==2026.12.10

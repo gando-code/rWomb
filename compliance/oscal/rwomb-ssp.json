@@ -1,0 +1,2304 @@
+{
+  "system-security-plan": {
+    "uuid": "9d5976fb-ce10-5b9f-b0c4-38005873e7d6",
+    "metadata": {
+      "title": "rWomb public research software \u2014 preliminary SSP",
+      "last-modified": "2026-12-16T00:00:00Z",
+      "version": "0.1",
+      "oscal-version": "1.1.3",
+      "remarks": "Developer draft; not independently assessed, not authorized."
+    },
+    "import-profile": {
+      "href": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_LOW-baseline_profile.json"
+    },
+    "system-characteristics": {
+      "system-ids": [
+        {
+          "id": "RWOMB-PUBLIC-RND"
+        }
+      ],
+      "system-name": "rWomb public research software",
+      "description": "Public nonclinical research code, synthetic data and CI. No sensitive, federal, clinical, or regulated information.",
+      "security-sensitivity-level": "low",
+      "system-information": {
+        "information-types": [
+          {
+            "title": "Public research code and synthetic evidence",
+            "description": "No protected data within proposed scope."
+          }
+        ]
+      },
+      "security-impact-level": {
+        "security-objective-confidentiality": "low",
+        "security-objective-integrity": "low",
+        "security-objective-availability": "low"
+      },
+      "status": {
+        "state": "under-development"
+      },
+      "authorization-boundary": {
+        "description": "Proposed logical boundary: repo content, ephemeral workflow workspace and public-safe artifacts. GitHub infrastructure, account and endpoints external; no inheritance approved."
+      }
+    },
+    "system-implementation": {
+      "users": [
+        {
+          "uuid": "1e798499-8132-5b1a-884c-39181c283b4b",
+          "title": "Proposed maintainer role",
+          "description": "Owner and independent reviewer roles not formally approved."
+        }
+      ],
+      "components": [
+        {
+          "uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+          "type": "this-system",
+          "title": "rWomb research software",
+          "description": "Public research code and CI definitions; hosting external.",
+          "status": {
+            "state": "under-development"
+          }
+        }
+      ]
+    },
+    "control-implementation": {
+      "description": "Full preliminary LOW inventory. Partial/planned only; unassessed controls recorded as planned for schema representation; no control satisfaction asserted.",
+      "implemented-requirements": [
+        {
+          "uuid": "93ca3448-4535-59ae-a034-25011e6a9553",
+          "control-id": "ac-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "ac5c8965-f4b1-5658-be33-693b707174d5",
+              "description": "Policy draft",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "ef8d2839-ed93-5954-ac3d-f68f4de38317",
+          "control-id": "ac-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "2af1505a-967d-5ed0-a283-bdf3bf1b35bd",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "b2796c1a-4975-561f-ad6c-d227bc2708ec",
+          "control-id": "ac-3",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "2c6b3949-2021-5fd5-8f9b-51f224304554",
+              "description": "CI least privilege; account enforcement unverified",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "197ddd34-0459-56af-9e94-7015598c3209",
+          "control-id": "ac-7",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "4e4341f5-db34-5967-9f09-567ce9520c49",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "a4f96e7d-f4bb-58d0-b7dc-7547d9086675",
+          "control-id": "ac-8",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "1b0d4308-114e-5dac-a17d-f5a447968bbe",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "041b6e0f-5715-52b7-b374-a03732dbd66b",
+          "control-id": "ac-14",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "cecbcba8-cff0-5017-8468-36ae5da1f095",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "e903d4bd-56e6-5430-b0c8-bb6b7a248d75",
+          "control-id": "ac-17",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "d51473bc-6a96-569b-b077-d326e9c150d5",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "4ac96512-a461-528c-9c5c-b7e4c0da18ab",
+          "control-id": "ac-18",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "38316892-9bae-5a79-a70a-46909cb2932e",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "04d13b74-81c4-56d7-ac0f-7650439a8660",
+          "control-id": "ac-19",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "032cda5b-e529-551e-af45-0c337dbc7fed",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "5e032267-8d08-507a-8132-bf3f0e5c732e",
+          "control-id": "ac-20",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "22c747c5-b106-59d2-b7de-d19f25599839",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "52bfd19f-caa3-5283-ae9e-6cf682abcdc9",
+          "control-id": "ac-22",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "a2eacdec-154a-5351-8004-7ad6bea4cc68",
+              "description": "Public data boundary policy",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "21c6f27c-db2c-55e8-9311-539e155a48f9",
+          "control-id": "at-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "52bd75a1-55c3-5483-afef-a4471d616cfe",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "8c0a2ea7-5a4f-5fe0-960c-9cb1edef569b",
+          "control-id": "at-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "fdc6e47f-5a7f-5003-b32f-a547f5e69a69",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "76882e92-f727-5702-89a4-47e642cd9c65",
+          "control-id": "at-2.2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "d8033d94-a760-5a6e-841d-edb070f75058",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "813a34eb-052c-59ce-a43e-94ed64765fd5",
+          "control-id": "at-3",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "bf6a36ac-b9e7-5f10-a607-3586cef3f789",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "62414f60-591b-56f5-b318-4a5b47ff1040",
+          "control-id": "at-4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "0912d688-651d-5fe6-ab7d-5deeec0ea96e",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "6a99fdb3-63d9-501c-971f-06213baafd52",
+          "control-id": "au-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "c8f635d7-ba31-5183-b3db-7ae1e9056abe",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "e8c6cc94-3e7d-5274-a7a4-a59d7008d5aa",
+          "control-id": "au-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "01624af9-2c35-5d37-9f67-f6a4c8b00855",
+              "description": "CI event evidence limited; platform audit not assessed",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "eb3c4236-f3f1-5b6b-9a6d-faa5eac1834b",
+          "control-id": "au-3",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "d7a5904f-dae8-5d22-8d1a-e79e435d3340",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "b8d79ea4-62e9-5455-94a4-8e4c3a201e71",
+          "control-id": "au-4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "9cce3f31-b3c4-5de2-b1d6-d4924655e275",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "2c7faddf-903f-52da-87db-0321cf574280",
+          "control-id": "au-5",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "29df29d7-d852-5405-b543-d6fa28f04cd9",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "93b9232e-2bce-5b9d-9e4f-317187cb5c41",
+          "control-id": "au-6",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "cb109ca8-a934-59f9-a701-5a3f18fba2f4",
+              "description": "Review strategy; reviewer pending",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "4b95e43e-c05e-50cb-b3de-522e8e7c4c2e",
+          "control-id": "au-8",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "2cae4011-9f87-5712-8eeb-58aa1535d551",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "c2700aa1-d7fd-5b4f-9fee-d6ebc7055556",
+          "control-id": "au-9",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "e111d136-edbf-5c49-9542-7acc1959f477",
+              "description": "SHA manifest; platform log controls unassessed",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "3fa05183-1a5d-5846-bda6-58a2b186d953",
+          "control-id": "au-11",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "bd372050-9c17-52f7-b035-43d3aac8de33",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "e82e0cd9-65bd-5b17-8ef5-ac3d883a3149",
+          "control-id": "au-12",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "a0a1b77a-7e4c-50aa-9e59-feff1724be7f",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "54aed704-cf63-5dfc-94f5-219a4144e50d",
+          "control-id": "ca-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "c8d5e02b-2a2f-56bf-a6a9-96fff2ea66a3",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "c17a62bb-8d93-53ef-9286-ccdaf2cc55bf",
+          "control-id": "ca-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "ef5b1b4b-aec3-5186-8bb9-b57dcac2b668",
+              "description": "Developer-only assessment plan",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "ca63426f-b47b-5c93-a97f-600ee7b58f45",
+          "control-id": "ca-3",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "1769793c-fdca-5ccd-a5d4-40f66629c6a4",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "b410dc7d-09f1-53b5-8e33-09bb63a40507",
+          "control-id": "ca-5",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "6d538683-8c85-51e4-be5a-1668449ac60b",
+              "description": "Open POA&M register",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "fa9205c6-bb45-565d-900e-ef74d48ca136",
+          "control-id": "ca-6",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "c89d9a9b-3888-5bb0-a11a-0f6eb5051783",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "b394f812-897b-5d46-9718-4645461b4cc1",
+          "control-id": "ca-7",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "b55057fb-1f03-52b4-9481-5582412951a9",
+              "description": "Monitoring CI configured; execution verification pending",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "9796e327-487a-5aa4-931d-9da33e7c420a",
+          "control-id": "ca-7.4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "723b148e-7851-553a-9470-2cd333d91ac3",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "f32d13ba-1bf9-5482-b33b-007b0941adcd",
+          "control-id": "ca-9",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "b32ba82d-11fd-5ded-b85e-e9807ff878ad",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "0a360a3e-559f-52de-bd90-4274530b525a",
+          "control-id": "cm-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "513ef5ca-80f9-502b-9760-98e6b79500ca",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "b38b32c1-3e9e-569b-96ed-cd21f477686a",
+          "control-id": "cm-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "03d03c18-1d7e-5da6-86b5-5b9f2fe33120",
+              "description": "Version-controlled baseline",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "4cf15f01-c040-585b-96af-5a4f6ca0d603",
+          "control-id": "cm-4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "0db175c3-fd32-54ad-a9e3-f35c91ab0c40",
+              "description": "Proposed impact review procedure",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "a99fbe29-36c7-505d-a65c-10159ed4f50e",
+          "control-id": "cm-5",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "6c17e269-e39d-5aad-961a-7c7e21791659",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "859c45fd-006f-5375-9631-34e7482285be",
+          "control-id": "cm-6",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "fa17a678-9f8f-5145-9ed3-4346c628928e",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "c50c1776-62b8-5d94-9245-c2cc63ad6480",
+          "control-id": "cm-7",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "56be560f-3425-5f2d-aa77-8b66c3accb41",
+              "description": "Read-only CI and no service listeners in scope",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "7a630f77-ae3f-5f59-b35c-5f92ded1637f",
+          "control-id": "cm-8",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "e2caa283-37cb-5153-aeb6-302ca0707089",
+              "description": "Logical inventory and BOM draft",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "1fbc1f52-55e7-5591-b07a-eab3a81e3734",
+          "control-id": "cm-10",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "accc9138-7ff7-5527-b5fe-a726f4969c92",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "36885b70-1f12-5d3d-b4ac-9c56b26cb0ad",
+          "control-id": "cm-11",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "b8130a33-2adb-5a35-949b-6f7685e4e2cc",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "858bfd29-d276-5ae8-9bcf-25ffd0d866e9",
+          "control-id": "cp-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "44797c55-ed12-5691-a4db-6b40470f4dac",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "60f8727f-e2d3-56c6-9183-b06b1da51b8e",
+          "control-id": "cp-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "d900caea-2319-5fdf-ae9a-4f6892f75760",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "2e04348d-aff8-5f85-98ec-1a8262f1a847",
+          "control-id": "cp-3",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "d259105b-607a-5b1b-8c71-04aedbff7515",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "f8b69987-e4c5-513f-9426-12e6efbd5ac3",
+          "control-id": "cp-4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "3d97b440-6eaa-5120-bf20-6e14b63b1f79",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "2c13be72-1b01-52a9-8a74-993d694cdc22",
+          "control-id": "cp-9",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "b420d632-868f-50f2-b352-b9648de85b15",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "56e9ab15-cd8c-5165-ae81-b59d51c49876",
+          "control-id": "cp-10",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "59e42a93-04e0-5f4f-85bd-904a4093155c",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "60da2cbb-af39-5af5-b8a3-aa599e5fafac",
+          "control-id": "ia-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "9886545f-041a-5b74-a2aa-5a863425dad8",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "d5974e10-9a1a-5bde-8837-4c112e1c9369",
+          "control-id": "ia-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "b9581351-a766-5c7a-bd40-7e7d9b2104f0",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "16e936ef-baa2-5ab6-891d-bce0e127ce21",
+          "control-id": "ia-2.1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "cb17a950-b338-55d0-9296-d61cecddf9b8",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "ab650bae-57f4-5c30-84ca-fb3c0b72d4b4",
+          "control-id": "ia-2.2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "eb77e31e-004e-5b79-8f54-c7ba0480a283",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "884fbe7c-d939-5039-8939-7b52c4b10081",
+          "control-id": "ia-2.8",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "61d833a2-0a56-5cec-832e-5e14ffa14438",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "7f1512f0-fe6d-5484-8889-35dc3b5c5573",
+          "control-id": "ia-2.12",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "052074d2-fe96-5fb2-845f-8ef984bdf835",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "b0ddc0fc-f287-5725-ace6-5709cfa2dc53",
+          "control-id": "ia-4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "9d0e7e6c-caff-5918-a682-7ff7e7024b7c",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "0420954d-c114-5959-8fe3-762530f9ae5a",
+          "control-id": "ia-5",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "ba6d27b9-650c-5e7f-8df7-ae06ed03cbe0",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "8afa6edd-8ffa-5283-b0a3-038be1aa373a",
+          "control-id": "ia-5.1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "66445b84-9385-5bce-a825-64349ebb56e0",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "ab7ca999-9834-5062-a838-e5900635dbb6",
+          "control-id": "ia-6",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "b40c8371-7125-5ee8-9a7f-f25b7afe96a4",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "70f8601a-8d37-512f-b1ea-76828b160e6f",
+          "control-id": "ia-7",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "bd3dd347-bd90-513e-bee2-7de9dab5240e",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "3a593328-4b2d-5745-ba1e-69530b92ed95",
+          "control-id": "ia-8",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "b98b55bd-a0f4-5c3a-ba37-a6c3c63a3a6f",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "a24654e2-8667-54f2-b77b-12ae68f15454",
+          "control-id": "ia-8.1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "3cb3f25d-8f6e-5cbb-91ba-533087d4095b",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "38ef5756-9202-54d9-8ec5-0b999e06dc95",
+          "control-id": "ia-8.2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "fd46a0be-22cc-59a3-8071-091d4299d9cd",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "14e8fd65-b6ce-5511-b2d5-1febbb63dbee",
+          "control-id": "ia-8.4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "31202b81-7e59-52b8-811d-e756520d3072",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "9fa3459b-a70d-5fd0-a96c-9a44ec2cfcd7",
+          "control-id": "ia-11",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "cc93b73e-472a-59f9-92e5-977707dc17c3",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "e304bc26-d5c9-5f9e-a4c8-f5c153745672",
+          "control-id": "ir-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "677b1bba-96f2-535d-8602-1c71b9fbdf82",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "dbc1ccf6-f6bc-5e72-9d6b-c2d92b33eaec",
+          "control-id": "ir-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "91b0f1c5-3a61-5a2a-9390-be2dc9ce90d0",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "850bce03-0e89-57a9-a3d4-fec2fb473887",
+          "control-id": "ir-4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "c009ddc5-5eb9-5137-a439-4961f645882f",
+              "description": "Response procedure drafted; unexercised",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "1ea01686-25ea-53d4-95ec-8f5e4cc27652",
+          "control-id": "ir-5",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "cb31e46f-6020-5f47-80f9-b63fb56bff09",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "ab5f8656-ea15-5e2e-9859-aea7d208db27",
+          "control-id": "ir-6",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "cb50177d-1117-5d03-9a1d-e0ca975cf64f",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "417c72a8-9049-56fa-949f-7b61ffac779c",
+          "control-id": "ir-7",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "e1f0d8db-3f6c-56a5-b4ed-bff2811cd51d",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "2c291911-777d-57c0-8b29-b7205fcbb2e6",
+          "control-id": "ir-8",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "4e8d4a53-cbeb-53c6-b6b1-332c11315bc4",
+              "description": "Incident plan drafted",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "94af7b63-6c9b-5255-b4d4-c405bc85666c",
+          "control-id": "ma-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "46a94c67-4dc1-5d17-9b61-bc955727388a",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "e99e66b9-5e69-5afa-b98a-0d947602e666",
+          "control-id": "ma-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "1247c18b-9758-5ca2-871a-8ba3d9b2321f",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "51736ea4-4239-5270-83e5-48cf504fb16e",
+          "control-id": "ma-4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "f0dfb561-2248-5ba4-89e6-8c75b11cd18a",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "60c33fe5-afe6-5a79-80ab-56f6dbdcefba",
+          "control-id": "ma-5",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "6cdade4b-4581-5c6f-8679-48098e29db9f",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "4a5438fc-88b6-5c46-b907-cfcb77002d56",
+          "control-id": "mp-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "75b61786-f6a2-544f-bd95-a6e2c9b4f1d4",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "dc1188b2-7ac7-503f-b2cc-876c9df6d808",
+          "control-id": "mp-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "b31b3703-c7b6-5ccc-8c0f-0f385a8e5862",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "30628424-d850-5f8a-8744-004660cde024",
+          "control-id": "mp-6",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "3f1dd867-8e45-5110-aaf1-b378fdf2462b",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "f083d70c-f52a-506d-804e-9a711b83d1ac",
+          "control-id": "mp-7",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "2e3bca75-d1c3-500c-aafb-1c662a80ef44",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "39e450e9-d668-5432-906f-95e06c702e59",
+          "control-id": "pe-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "4fcac6f6-6b20-55fe-b440-935084ffb87c",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "8809c2c9-fa24-5ebd-b168-6ce6184eb204",
+          "control-id": "pe-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "a255a39c-6ba3-5a0f-b0ed-292b0754f855",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "b439450d-dfa4-5e55-b151-1918c1ba9552",
+          "control-id": "pe-3",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "f00172a7-67f6-5965-b4b7-fddd72880e28",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "9a413517-930d-55f2-82b0-00fad06a48e9",
+          "control-id": "pe-6",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "be5ecc6f-9e44-5e18-b7d9-addd77804fcf",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "b769d9a1-7b73-57d8-ae90-571291e38802",
+          "control-id": "pe-8",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "09af0cd8-6380-58ea-894e-cb06f5bfd7f3",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "386c28b7-2a99-5f42-a52e-6981ce6e7fd7",
+          "control-id": "pe-12",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "8b37ef9a-0c2b-5dd0-88b5-ad32170723d5",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "5cc6f3af-b9ee-5cb6-9e82-cd8ddce1a24f",
+          "control-id": "pe-13",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "15762f5e-068a-58d2-b466-65517743a9f9",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "435969a1-1658-5bb3-96b4-befecff28f0a",
+          "control-id": "pe-14",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "47837821-7479-5bf1-af28-a444e6dbb9a9",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "0dd9eb94-cb2c-54f5-94e5-4d38c4291e94",
+          "control-id": "pe-15",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "c23b09f1-5ced-5236-8077-cd3bb9b48ebb",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "53af3774-4426-5e31-a845-3775351ca750",
+          "control-id": "pe-16",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "6da0c237-3ccb-57f5-9284-ade5635e72cf",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "b2579ec2-2f6e-534a-be29-7eae0b05c84a",
+          "control-id": "pl-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "0bb88841-8c3e-59c8-8507-55761105c472",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "b221ca69-4816-538e-870a-c3232a69734b",
+          "control-id": "pl-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "ca4b017e-307d-5300-9185-442f1e424c71",
+              "description": "SSP draft",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "a2da6709-b9cf-5247-81d3-402179813341",
+          "control-id": "pl-4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "29e91ba2-d825-5538-85e2-681435eeacf2",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "4b453f8a-cc01-5555-8d97-f876880d6610",
+          "control-id": "pl-4.1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "a06728ff-615c-52c0-b8d3-86e063f0cf4c",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "d9c3cb81-8aeb-5a42-a79c-599c2e75f29e",
+          "control-id": "pl-10",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "05ceddd8-137d-5742-8802-f4349d5defd5",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "8f5a41f7-fd37-51fb-ace7-dc88498846e9",
+          "control-id": "pl-11",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "5a8c048a-ae47-5c0d-8064-6485c5a180c1",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "3fa19003-62c3-5261-96e1-7de2b7a20434",
+          "control-id": "ps-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "2501e28f-eaa5-54ca-8b1d-dd47f886823d",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "fb142f15-5d73-5c59-a77d-437078fd7cad",
+          "control-id": "ps-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "c6b883a3-330d-5fa9-b2f2-8ffa3835427e",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "f64dcf51-864e-59fc-af01-9563937c0504",
+          "control-id": "ps-3",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "5430c532-ec57-50f2-941c-c7c2d49822e6",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "2a819dfc-1c58-5e58-a810-978ddd5f8bb3",
+          "control-id": "ps-4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "931039bc-e7ed-5d7e-bd78-703be3b8c0c1",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "6d35f0b3-6fd6-54d6-9919-1a368f383f99",
+          "control-id": "ps-5",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "4cd8d96b-212c-52b9-b275-2a9d68e967f9",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "abd090b6-112f-50c3-bd74-9c3c2b3fec30",
+          "control-id": "ps-6",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "f0dbf78a-564b-545c-9e48-844e33d00a04",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "07040108-7555-5fda-a132-5c483cdabcb0",
+          "control-id": "ps-7",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "8cc1f626-ffcf-5214-bd99-89808d4ff9da",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "203bafe2-671b-5b5d-9f00-5bcce04ecbe6",
+          "control-id": "ps-8",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "7e07f775-22e5-5d50-8cf3-586c56b14f65",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "b077176b-2181-530f-b3f3-aa8d8330762b",
+          "control-id": "ps-9",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "308f2fb3-e4af-5271-938b-c615408d1f37",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "0b269339-07f6-55c9-acb1-6c09ade4c61a",
+          "control-id": "ra-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "4c69f137-79f6-51aa-a599-91738de1b977",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "e3a6669b-bcab-56a5-997c-4382fc5fcdc0",
+          "control-id": "ra-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "f434e052-d53b-5547-bab1-e3105a85c9bc",
+              "description": "Preliminary impact classification",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "9c3704d2-eb59-5a44-b13d-fd05e6acfe3a",
+          "control-id": "ra-3",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "f1773daf-22a4-5ded-8d0e-cb21a84ca00b",
+              "description": "Threat model draft",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "c89c6885-a10d-582b-a080-76f515e30f5c",
+          "control-id": "ra-3.1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "af781329-da39-5203-aa69-84378d691e27",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "78a6c76a-2417-5da1-9876-296981f58b02",
+          "control-id": "ra-5",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "bc05b2f8-3950-53f5-89f7-40358b1ff240",
+              "description": "Vulnerability scans configured; results tracked separately",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "d9395739-6530-5fb5-a60b-effe25b86f46",
+          "control-id": "ra-5.2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "f462a850-2490-5f8c-a0ea-7c788ece534c",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "58fd7a98-ba93-5eb1-b7f9-1ce2228bdfea",
+          "control-id": "ra-5.11",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "b9482060-31ea-5fa9-b060-45c62f413927",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "478a8ab8-922e-5f39-bc45-6ff80d28c617",
+          "control-id": "ra-7",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "e6e42336-978f-536f-8415-58dcbc27b856",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "a1074744-e9e9-5d11-a8a6-313376905d87",
+          "control-id": "sa-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "d5440879-6802-5ef4-932e-1d93d5e6b786",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "6a42f96c-ca8b-5173-92f7-068eb62f088d",
+          "control-id": "sa-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "c183b0dc-eb27-5a71-83e9-d8fe30ad0b81",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "638910f3-3005-5d67-87b1-82a69033fab6",
+          "control-id": "sa-3",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "34c03c8a-8d99-537c-b8ac-43938d451c82",
+              "description": "Review and development evidence process",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "38cf0691-00fe-591d-8bdb-00c1d842d56f",
+          "control-id": "sa-4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "b60e3106-9ebb-505f-ad16-92395a07caa4",
+              "description": "Supply-chain handling guidance only",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "0e88a855-9ace-5ebd-925e-a84563faeda1",
+          "control-id": "sa-4.10",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "fbac2ab5-ae6e-5f8b-9e94-cd063c0ebc3b",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "e0d86e61-0d47-57a0-bc3a-7a83b6d0adea",
+          "control-id": "sa-5",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "5c12f97f-6765-555b-b2e8-1fa4ef659d07",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "d4b6ba92-6813-533f-93b8-a17c74268f98",
+          "control-id": "sa-8",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "33b8f9f0-39b8-54ad-9ee5-eaa621c625c5",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "f5b51353-c32e-5723-8cec-64c9e17075e3",
+          "control-id": "sa-9",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "4f75a26b-c217-5469-a600-8dd99a307a77",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "3073f8fd-d04b-5192-b659-c9ea29622568",
+          "control-id": "sa-22",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "af7503c8-31ab-53ae-bbec-2a5422f5861e",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "c625480f-4f81-5a01-bfa6-427730c2fddf",
+          "control-id": "sc-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "b459239b-6c1d-5cf3-be9c-81a83f533ee4",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "dbda827c-5d15-5c2a-bb10-b93d1471b091",
+          "control-id": "sc-5",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "0ee6e554-06ec-58fc-8084-59c5b523c090",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "54648b02-2050-5eae-a84a-bb75bca6d13d",
+          "control-id": "sc-7",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "35f1eebd-ff08-57ef-82b9-f495f5c5d64d",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "d0fd5bf9-1f56-542c-8c19-5d37ecf4f6dd",
+          "control-id": "sc-12",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "d58cec86-ae68-5e05-93cf-b32f4850ef79",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "9cba5657-7f49-55b8-afae-a2696d5d2266",
+          "control-id": "sc-13",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "a84661e9-a875-512d-ad60-1cc8ba0b61ac",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "fba42daf-8da0-535a-8f5d-7757751757d1",
+          "control-id": "sc-15",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "0ee769ff-4d18-505f-80e2-011eecde9d1d",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "8bd113ee-843c-507c-9828-a7bcd25b3ff9",
+          "control-id": "sc-20",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "6f921c5e-c87c-572f-9ec7-9cca1a1ff2b6",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "c8b9e522-9554-5148-89ca-c87eac4ca9bd",
+          "control-id": "sc-21",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "117a1d21-5443-5bda-80b2-38fbe22f0041",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "2974a0fb-8095-5826-ace3-f9fd0b864e6b",
+          "control-id": "sc-22",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "031e23dc-6311-5637-9c66-ae9bae22b80b",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "b9070288-fe98-58da-bee2-f092ea8d0c10",
+          "control-id": "sc-39",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "09e7552c-676e-5cf1-b43b-da9b8c4d6c84",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "bb2bbe53-8555-5819-a0f4-67c775782988",
+          "control-id": "si-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "2bffbe7d-463f-56b3-a3cd-e75f3706e65a",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "01006378-f36f-57c2-a470-a50e45117666",
+          "control-id": "si-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "6b9cee56-25a7-5549-bed3-2b29446b1c1a",
+              "description": "Dependency scan and update process",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "c471a3a6-8c0b-5196-afe6-aef7356e938c",
+          "control-id": "si-3",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "08ecd174-6a2c-557e-bfaa-0606641a520f",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "efaf1eee-af0e-51a1-a9e4-d416533df60d",
+          "control-id": "si-4",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "dd7ca7fc-428d-5d5c-87c5-e79db07eee9d",
+              "description": "CI monitoring limited to source and tooling",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "8cd596c1-fb15-5694-9e68-66332b1952ba",
+          "control-id": "si-5",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "9d16a395-5beb-58da-9590-67684d824348",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "96384465-97d0-56b5-bedf-faaaa6627f42",
+          "control-id": "si-12",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "9dc90531-7f4a-5b53-8cf1-9c047f3a2575",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "d1c7fab9-2027-5a1c-b781-4cf4ba6b2008",
+          "control-id": "sr-1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "c7a8574c-5859-56f1-8b09-cdd125865cbf",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "cefb20bc-308f-53d3-be95-f1abe8210b22",
+          "control-id": "sr-2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "5ca0c492-6734-5984-aab7-878de0963a8f",
+              "description": "Supply-chain risk management plan",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "4fad077c-f6b5-5cda-af65-aea708eb1159",
+          "control-id": "sr-2.1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "f2a497e4-7216-5def-9976-cc59aa832911",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "13a63a3b-b93f-57c9-871b-386b192ca12f",
+          "control-id": "sr-3",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "c20fc898-ab62-553f-898e-1cdcf40734f7",
+              "description": "Hash-locked tooling, SHA-pinned workflow",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "fac29c68-82f6-579b-b570-d50c9809d11a",
+          "control-id": "sr-5",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "80074bd6-d983-55d6-8754-f857b3b5638d",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "206ac66d-4bbb-55ef-a389-e4cbeb9b2b01",
+          "control-id": "sr-8",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "211f7416-dccc-521c-bc48-f53c2d2f0bce",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "e734ef3b-1993-59fc-98c7-990e72697ee0",
+          "control-id": "sr-10",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "8ec9685f-4e6a-5f3e-9561-6b0e76384dbe",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "8299e5d4-ab92-5dcb-93b9-b149a8a41e3c",
+          "control-id": "sr-11",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "68e078b3-dd39-50fe-a7a5-d7723213b77d",
+              "description": "Dependency integrity hashes; artifact signing not established",
+              "implementation-status": {
+                "state": "partial",
+                "remarks": "Matrix status: partial; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "93f27489-3d8a-5651-a228-3129aa9a78b3",
+          "control-id": "sr-11.1",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "d771da6b-a908-5198-93c2-c12c7285c68c",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "f914de62-8eee-50f4-9b0b-21801fda8791",
+          "control-id": "sr-11.2",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "7be37a3b-7ee9-5100-8756-7911a15e572e",
+              "description": "Sponsor/owner evidence and control-specific assessment required",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: planned; independent assessment not performed."
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "e3ecd6c3-21fb-595d-b6fb-e53da122ba1c",
+          "control-id": "sr-12",
+          "by-components": [
+            {
+              "component-uuid": "de828b45-0c94-5422-afda-1f26f0bcf297",
+              "uuid": "8f15df7b-453c-5258-9838-592dd4601d87",
+              "description": "No control-specific assessment; assign responsibility and confirm applicability",
+              "implementation-status": {
+                "state": "planned",
+                "remarks": "Matrix status: unassessed; independent assessment not performed."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
