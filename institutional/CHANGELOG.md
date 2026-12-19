@@ -14,3 +14,11 @@
 - Report and digest included in existing daily CI, with date-seeded fixture variation.
 - Explicit proposed negative HRL definitions and unimplemented frontier research tracks.
 - No original hypotheses, baseline, scientific readiness, authorization or dependency changes.
+
+## 2026-12-18 — Restricted proof-carrying verification v0.1.0
+
+- Seven fixed polynomial identities with independent exact-grid certificate checking.
+- Exact affine reference-frame benchmarks and adversarial covariance/observable cases for all ten IDs.
+- Rational square-root and exponential error certificates; fail-closed numerical abstention.
+- Daily deterministic replay and historical simulation baseline regression gate with existing attestations.
+- External-kernel Lean/Rocq roadmap remains proposed; no change to scientific or security readiness.

@@ -50,6 +50,18 @@ jobs:
         run: python -m scripts.institutional
       - name: Frontier mathematical assurance (daily seeded synthetic review)
         run: python -m scripts.frontier
+      - name: Generate and independently replay finite proof and error certificates
+        run: |
+          python -m scripts.certificates --verify research/certificates/2026-12-18.json
+          day="$(date -u +%F)"
+          python -m scripts.certificates --date "$day"
+          tempdir="$(mktemp -d)"
+          trap 'rm -rf "$tempdir"' EXIT
+          python -m scripts.certificates --date "$day" --output "$tempdir/certificates.json"
+          cmp verification-output/certificates.json "$tempdir/certificates.json"
+          cmp verification-output/certificates.sha256.json "$tempdir/certificates.sha256.json"
+          python -m scripts.certificates --verify verification-output/certificates.json > verification-output/certificate-replay.json
+          cat verification-output/certificate-replay.json
       - name: Python SAST (medium or higher)
         if: always()
         run: |
@@ -64,7 +76,9 @@ jobs:
         if: always()
         run: |
           mkdir -p verification-output
-          python -m rwomb --trials 5000 > verification-output/synthetic-assurance.json
+          python -m rwomb --trials 5000 --seed 42 > verification-output/synthetic-assurance.json
+          python -m scripts.certificates --baseline verification-output/synthetic-assurance.json > verification-output/baseline-replay.json
+          cat verification-output/baseline-replay.json
       - name: Upload review evidence (public-safe, no credentials)
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

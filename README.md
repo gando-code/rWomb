@@ -47,3 +47,17 @@ consistency and uncertainty abstention without replacing the ten v7.0 hypotheses
 Run `PYTHONPATH=src python -m scripts.frontier` for a date-seeded 60-check synthetic report.
 Daily CI runs this extension; it does not autonomously rewrite code, prove biological efficacy,
 establish universal complexity improvements, promote HRL/TRL or issue authorization.
+
+## Restricted proof-carrying verification v0.1.0
+
+[Verification architecture and external-kernel roadmap](institutional/09_Certified_Verification.md):
+seven checkable polynomial identities, finite affine reference-frame counterexamples
+for all ten IDs, and bounded rational square-root/exponential enclosures with explicit
+error certificates and abstention. Generate and independently replay artifacts:
+```sh
+PYTHONPATH=src python -m scripts.certificates --date 2026-12-18
+PYTHONPATH=src python -m scripts.certificates --verify verification-output/certificates.json
+```
+The daily pipeline also compares the existing 50,000 synthetic trials against the preserved
+seed-42 baseline. No Lean compilation, general quantum reference-frame theorem, biological
+validation, independent institutional review or security authorization is claimed.

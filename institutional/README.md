@@ -18,3 +18,5 @@ promotion, regulatory approval, clinical benefit, sponsorship, or security autho
 - [Release notes](CHANGELOG.md) — scope and known limitations.
 
 The original portfolio and security plans remain in [docs](../docs) and [compliance](../compliance).
+
+- [Restricted proof-carrying verification extension](09_Certified_Verification.md) — checkable polynomial identities, relational benchmarks, certified numerical fallback, external-kernel roadmap.

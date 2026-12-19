@@ -1,0 +1,762 @@
+{
+  "authorization": "NOT_AUTHORIZED",
+  "budget_exhaustion": "ABSTAIN",
+  "canonical_sha256": "4d672075b62668bfc917da5cfb618d5d815aba29dca6c23d222ae25a0a86b7ba",
+  "date_utc": "2026-12-18",
+  "external_review": false,
+  "hrl_promotion": false,
+  "numerical": [
+    {
+      "certificates": [
+        {
+          "function": "sqrt",
+          "lower": "185363/131072",
+          "steps": 18,
+          "tolerance": "1/100000",
+          "upper": "46341/32768",
+          "x": "2"
+        },
+        {
+          "function": "exp",
+          "lower": "14499008339/7200000000",
+          "steps": 7,
+          "tolerance": "1/100000",
+          "upper": "9627348948983/4780800000000",
+          "x": "7/10"
+        }
+      ],
+      "id": "A01"
+    },
+    {
+      "certificates": [
+        {
+          "function": "sqrt",
+          "lower": "3632373/2097152",
+          "steps": 22,
+          "tolerance": "1/1000000",
+          "upper": "7264749/4194304",
+          "x": "3"
+        },
+        {
+          "function": "exp",
+          "lower": "88793407/41943040",
+          "steps": 8,
+          "tolerance": "1/1000000",
+          "upper": "22997494843/10863247360",
+          "x": "3/4"
+        }
+      ],
+      "id": "A02"
+    },
+    {
+      "certificates": [
+        {
+          "function": "sqrt",
+          "lower": "2",
+          "steps": 1,
+          "tolerance": "1/10000000",
+          "upper": "2",
+          "x": "4"
+        },
+        {
+          "function": "exp",
+          "lower": "12323063363/5537109375",
+          "steps": 9,
+          "tolerance": "1/10000000",
+          "upper": "3142381202621/1411962890625",
+          "x": "4/5"
+        }
+      ],
+      "id": "A03"
+    },
+    {
+      "certificates": [
+        {
+          "function": "sqrt",
+          "lower": "600239925/268435456",
+          "steps": 29,
+          "tolerance": "1/100000000",
+          "upper": "1200479855/536870912",
+          "x": "5"
+        },
+        {
+          "function": "exp",
+          "lower": "86938731314211155849/37158912000000000000",
+          "steps": 10,
+          "tolerance": "1/100000000",
+          "upper": "30465815475003245855599/13021544448000000000000",
+          "x": "17/20"
+        }
+      ],
+      "id": "A04"
+    },
+    {
+      "certificates": [
+        {
+          "function": "sqrt",
+          "lower": "82191237/33554432",
+          "steps": 33,
+          "tolerance": "1/1000000000",
+          "upper": "10520478339/4294967296",
+          "x": "6"
+        },
+        {
+          "function": "exp",
+          "lower": "121209241286608799/49280000000000000",
+          "steps": 11,
+          "tolerance": "1/1000000000",
+          "upper": "58665272797828057787/23851520000000000000",
+          "x": "9/10"
+        }
+      ],
+      "id": "A05"
+    },
+    {
+      "certificates": [
+        {
+          "function": "sqrt",
+          "lower": "363629291333/137438953472",
+          "steps": 37,
+          "tolerance": "1/10000000000",
+          "upper": "90907322835/34359738368",
+          "x": "7"
+        },
+        {
+          "function": "exp",
+          "lower": "5073137925756508057571521/1961990553600000000000000",
+          "steps": 12,
+          "tolerance": "1/10000000000",
+          "upper": "17213156982680573607811769579/6657033948364800000000000000",
+          "x": "19/20"
+        }
+      ],
+      "id": "A06"
+    },
+    {
+      "certificates": [
+        {
+          "function": "sqrt",
+          "lower": "97184015999/34359738368",
+          "steps": 40,
+          "tolerance": "1/100000000000",
+          "upper": "388736063997/137438953472",
+          "x": "8"
+        },
+        {
+          "function": "exp",
+          "lower": "48442572121/46080000000",
+          "steps": 6,
+          "tolerance": "1/100000000000",
+          "upper": "53916582770681/51287040000000",
+          "x": "1/20"
+        }
+      ],
+      "id": "A07"
+    },
+    {
+      "certificates": [
+        {
+          "function": "sqrt",
+          "lower": "3",
+          "steps": 1,
+          "tolerance": "1/1000000000000",
+          "upper": "3",
+          "x": "9"
+        },
+        {
+          "function": "exp",
+          "lower": "55700614271/50400000000",
+          "steps": 7,
+          "tolerance": "1/1000000000000",
+          "upper": "5665548194423/5126400000000",
+          "x": "1/10"
+        }
+      ],
+      "id": "A08"
+    },
+    {
+      "certificates": [
+        {
+          "function": "sqrt",
+          "lower": "111262753843565/35184372088832",
+          "steps": 47,
+          "tolerance": "1/10000000000000",
+          "upper": "222525507687135/70368744177664",
+          "x": "10"
+        },
+        {
+          "function": "exp",
+          "lower": "2664968912600423/2293760000000000",
+          "steps": 9,
+          "tolerance": "1/10000000000000",
+          "upper": "5782982540342925929/4977459200000000000",
+          "x": "3/20"
+        }
+      ],
+      "id": "A09"
+    },
+    {
+      "certificates": [
+        {
+          "function": "sqrt",
+          "lower": "1867093771246539/562949953421312",
+          "steps": 50,
+          "tolerance": "1/100000000000000",
+          "upper": "3734187542493089/1125899906842624",
+          "x": "11"
+        },
+        {
+          "function": "exp",
+          "lower": "14427820080767/11812500000000",
+          "steps": 10,
+          "tolerance": "1/100000000000000",
+          "upper": "445888344400847/365062500000000",
+          "x": "1/5"
+        }
+      ],
+      "id": "A10"
+    }
+  ],
+  "proofs": [
+    {
+      "normal_form": [
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ]
+      ],
+      "theorem": "ledger_cancellation",
+      "variables": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "normal_form": [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          -1
+        ]
+      ],
+      "theorem": "interval_telescoping",
+      "variables": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "normal_form": [],
+      "theorem": "oriented_triangle_boundary_squared",
+      "variables": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "normal_form": [
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          1
+        ]
+      ],
+      "theorem": "shear_inverse",
+      "variables": [
+        "s",
+        "x",
+        "y"
+      ]
+    },
+    {
+      "normal_form": [
+        [
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          1
+        ]
+      ],
+      "theorem": "shear_composition",
+      "variables": [
+        "s",
+        "t",
+        "x",
+        "y"
+      ]
+    },
+    {
+      "normal_form": [
+        [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          1
+        ]
+      ],
+      "theorem": "shear_variance_invariance",
+      "variables": [
+        "s",
+        "u",
+        "v",
+        "w"
+      ]
+    },
+    {
+      "normal_form": [
+        [
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          1
+        ]
+      ],
+      "theorem": "determinant_multiplicativity_2x2",
+      "variables": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h"
+      ]
+    }
+  ],
+  "reference_frames": [
+    {
+      "checks": {
+        "associativity": true,
+        "composition_observable": true,
+        "composition_state": true,
+        "invalid_covariance_rejected": true,
+        "invariant_mean_variance": true,
+        "inverse_observable": true,
+        "inverse_state": true,
+        "mismatched_composition_rejected": true,
+        "mismatched_observable_rejected": true,
+        "naive_coordinates_fail": true,
+        "omitting_cross_covariance_fails": true,
+        "singular_rejected": true
+      },
+      "diagonal_only": [
+        "3",
+        "2136/49"
+      ],
+      "id": "A01",
+      "naive": [
+        "41/7",
+        "1236/49"
+      ],
+      "original": [
+        "3",
+        "4"
+      ],
+      "shear": "10/7",
+      "transformed": [
+        "3",
+        "4"
+      ]
+    },
+    {
+      "checks": {
+        "associativity": true,
+        "composition_observable": true,
+        "composition_state": true,
+        "invalid_covariance_rejected": true,
+        "invariant_mean_variance": true,
+        "inverse_observable": true,
+        "inverse_state": true,
+        "mismatched_composition_rejected": true,
+        "mismatched_observable_rejected": true,
+        "naive_coordinates_fail": true,
+        "omitting_cross_covariance_fails": true,
+        "singular_rejected": true
+      },
+      "diagonal_only": [
+        "4",
+        "2528/49"
+      ],
+      "id": "A02",
+      "naive": [
+        "57/7",
+        "1439/49"
+      ],
+      "original": [
+        "4",
+        "4"
+      ],
+      "shear": "11/7",
+      "transformed": [
+        "4",
+        "4"
+      ]
+    },
+    {
+      "checks": {
+        "associativity": true,
+        "composition_observable": true,
+        "composition_state": true,
+        "invalid_covariance_rejected": true,
+        "invariant_mean_variance": true,
+        "inverse_observable": true,
+        "inverse_state": true,
+        "mismatched_composition_rejected": true,
+        "mismatched_observable_rejected": true,
+        "naive_coordinates_fail": true,
+        "omitting_cross_covariance_fails": true,
+        "singular_rejected": true
+      },
+      "diagonal_only": [
+        "5",
+        "2956/49"
+      ],
+      "id": "A03",
+      "naive": [
+        "73/7",
+        "1660/49"
+      ],
+      "original": [
+        "5",
+        "4"
+      ],
+      "shear": "12/7",
+      "transformed": [
+        "5",
+        "4"
+      ]
+    },
+    {
+      "checks": {
+        "associativity": true,
+        "composition_observable": true,
+        "composition_state": true,
+        "invalid_covariance_rejected": true,
+        "invariant_mean_variance": true,
+        "inverse_observable": true,
+        "inverse_state": true,
+        "mismatched_composition_rejected": true,
+        "mismatched_observable_rejected": true,
+        "naive_coordinates_fail": true,
+        "omitting_cross_covariance_fails": true,
+        "singular_rejected": true
+      },
+      "diagonal_only": [
+        "6",
+        "3420/49"
+      ],
+      "id": "A04",
+      "naive": [
+        "89/7",
+        "1899/49"
+      ],
+      "original": [
+        "6",
+        "4"
+      ],
+      "shear": "13/7",
+      "transformed": [
+        "6",
+        "4"
+      ]
+    },
+    {
+      "checks": {
+        "associativity": true,
+        "composition_observable": true,
+        "composition_state": true,
+        "invalid_covariance_rejected": true,
+        "invariant_mean_variance": true,
+        "inverse_observable": true,
+        "inverse_state": true,
+        "mismatched_composition_rejected": true,
+        "mismatched_observable_rejected": true,
+        "naive_coordinates_fail": true,
+        "omitting_cross_covariance_fails": true,
+        "singular_rejected": true
+      },
+      "diagonal_only": [
+        "7",
+        "80"
+      ],
+      "id": "A05",
+      "naive": [
+        "15",
+        "44"
+      ],
+      "original": [
+        "7",
+        "4"
+      ],
+      "shear": "2",
+      "transformed": [
+        "7",
+        "4"
+      ]
+    },
+    {
+      "checks": {
+        "associativity": true,
+        "composition_observable": true,
+        "composition_state": true,
+        "invalid_covariance_rejected": true,
+        "invariant_mean_variance": true,
+        "inverse_observable": true,
+        "inverse_state": true,
+        "mismatched_composition_rejected": true,
+        "mismatched_observable_rejected": true,
+        "naive_coordinates_fail": true,
+        "omitting_cross_covariance_fails": true,
+        "singular_rejected": true
+      },
+      "diagonal_only": [
+        "8",
+        "4456/49"
+      ],
+      "id": "A06",
+      "naive": [
+        "121/7",
+        "2431/49"
+      ],
+      "original": [
+        "8",
+        "4"
+      ],
+      "shear": "15/7",
+      "transformed": [
+        "8",
+        "4"
+      ]
+    },
+    {
+      "checks": {
+        "associativity": true,
+        "composition_observable": true,
+        "composition_state": true,
+        "invalid_covariance_rejected": true,
+        "invariant_mean_variance": true,
+        "inverse_observable": true,
+        "inverse_state": true,
+        "mismatched_composition_rejected": true,
+        "mismatched_observable_rejected": true,
+        "naive_coordinates_fail": true,
+        "omitting_cross_covariance_fails": true,
+        "singular_rejected": true
+      },
+      "diagonal_only": [
+        "9",
+        "5028/49"
+      ],
+      "id": "A07",
+      "naive": [
+        "137/7",
+        "2724/49"
+      ],
+      "original": [
+        "9",
+        "4"
+      ],
+      "shear": "16/7",
+      "transformed": [
+        "9",
+        "4"
+      ]
+    },
+    {
+      "checks": {
+        "associativity": true,
+        "composition_observable": true,
+        "composition_state": true,
+        "invalid_covariance_rejected": true,
+        "invariant_mean_variance": true,
+        "inverse_observable": true,
+        "inverse_state": true,
+        "mismatched_composition_rejected": true,
+        "mismatched_observable_rejected": true,
+        "naive_coordinates_fail": true,
+        "omitting_cross_covariance_fails": true,
+        "singular_rejected": true
+      },
+      "diagonal_only": [
+        "10",
+        "5636/49"
+      ],
+      "id": "A08",
+      "naive": [
+        "153/7",
+        "3035/49"
+      ],
+      "original": [
+        "10",
+        "4"
+      ],
+      "shear": "17/7",
+      "transformed": [
+        "10",
+        "4"
+      ]
+    },
+    {
+      "checks": {
+        "associativity": true,
+        "composition_observable": true,
+        "composition_state": true,
+        "invalid_covariance_rejected": true,
+        "invariant_mean_variance": true,
+        "inverse_observable": true,
+        "inverse_state": true,
+        "mismatched_composition_rejected": true,
+        "mismatched_observable_rejected": true,
+        "naive_coordinates_fail": true,
+        "omitting_cross_covariance_fails": true,
+        "singular_rejected": true
+      },
+      "diagonal_only": [
+        "11",
+        "228/49"
+      ],
+      "id": "A09",
+      "naive": [
+        "135/7",
+        "219/49"
+      ],
+      "original": [
+        "11",
+        "4"
+      ],
+      "shear": "1/7",
+      "transformed": [
+        "11",
+        "4"
+      ]
+    },
+    {
+      "checks": {
+        "associativity": true,
+        "composition_observable": true,
+        "composition_state": true,
+        "invalid_covariance_rejected": true,
+        "invariant_mean_variance": true,
+        "inverse_observable": true,
+        "inverse_state": true,
+        "mismatched_composition_rejected": true,
+        "mismatched_observable_rejected": true,
+        "naive_coordinates_fail": true,
+        "omitting_cross_covariance_fails": true,
+        "singular_rejected": true
+      },
+      "diagonal_only": [
+        "12",
+        "296/49"
+      ],
+      "id": "A10",
+      "naive": [
+        "151/7",
+        "260/49"
+      ],
+      "original": [
+        "12",
+        "4"
+      ],
+      "shear": "2/7",
+      "transformed": [
+        "12",
+        "4"
+      ]
+    }
+  ],
+  "rewrite_authorized": false,
+  "scientific_validation": "NONE",
+  "scope": "built-in abstract synthetic fixtures only",
+  "version": "0.1.0"
+}
