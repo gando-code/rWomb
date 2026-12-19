@@ -38,3 +38,12 @@ unchanged; exact-arithmetic counterexamples and control evidence-availability ch
 developer verification only. Run `PYTHONPATH=src python -m scripts.institutional` to produce
 the reproducible versioned report and SHA-256 digest. No scientific or security authorization
 claim is promoted by passing these checks.
+
+## Frontier mathematical assurance extension v0.1.0
+
+[NPCC-TCA / VERITAS research tracks](institutional/08_Frontier_Assurance.md) add exact rational
+checks, finite homology, typed finite rewrite contracts, noncompensating scope guards, local
+consistency and uncertainty abstention without replacing the ten v7.0 hypotheses.
+Run `PYTHONPATH=src python -m scripts.frontier` for a date-seeded 60-check synthetic report.
+Daily CI runs this extension; it does not autonomously rewrite code, prove biological efficacy,
+establish universal complexity improvements, promote HRL/TRL or issue authorization.

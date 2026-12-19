@@ -48,6 +48,8 @@ jobs:
           python scripts/readiness.py --output verification-output/readiness.json
       - name: Institutional verification release evidence
         run: python -m scripts.institutional
+      - name: Frontier mathematical assurance (daily seeded synthetic review)
+        run: python -m scripts.frontier
       - name: Python SAST (medium or higher)
         if: always()
         run: |
